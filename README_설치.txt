@@ -1,15 +1,22 @@
-네버윈터 나이츠 EE 한국어 패치 (일본어 패치 로더 기반) Ver. 1.6
+네버윈터 나이츠 EE 한국어 패치 (일본어 패치 로더 기반) Ver. 1.9
 ============================================================
 
 ■ 개요
 - 일본어 패치 로더(version.dll) 방식의 한국어 TLK + 한글 폰트 + 모듈 문자열 패치입니다.
 - 게임 본체(data 폴더)는 수정하지 않으며, 되돌리기는 파일 삭제만으로 가능합니다.
-- 한글 폰트: 나눔고딕 Regular 기반 (OFL 1.1, 페이스명 'BIZ UDPGothic'으로 리네임,
+- 한글 폰트: Noto Sans KR / 나눔고딕 Regular 기반 - (OFL 1.1, 페이스명 'BIZ UDPGothic'으로 리네임,
   가나·한자 등 필요 문자는 Noto Sans KR(OFL 1.1)에서 이식)
 
 ■ 파일 구성 (일본어 패치와 동일 레이아웃)
   version.dll                     로더 — nwnjp 폴더의 파일을 게임에 주입
   nwnjp/dialog.tlk                한국어 TLK (엔트리 112,228개, 텍스트 107,746개)
+  nwnjp/dialog_ts.tlk                한국어 TLK (엔트리 112,228개, 텍스트 107,746개)
+  nwnjp/dla.tlk
+  nwnjp/emb_mn.tsv
+  nwnjp/idtmpl.tsv
+  nwnjp/ossian.tlk
+  nwnjp/tyrants.tlk
+  nwnjp/ui_text.tsv
   nwnjp/BIZUDPGothic-Regular.ttf  한글 폰트
   nwnjp/OFL.txt                   폰트 라이선스
   nwnjp/emb.tsv                   모듈 임베디드 문자열 치환표 (17,356행)
@@ -39,4 +46,4 @@
 ■ 주의
 - version.dll은 일본어 패치에 포함된 프록시 DLL입니다. 일부 백신이 의심 파일으로
   분류할 수 있으니 신뢰 후 예외 처리해 주십시오.
-- Ver. 1.6 (2026-12-09)
+- Ver. 1.9 (2026-12-14)
