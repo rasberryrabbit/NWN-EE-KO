@@ -1,0 +1,553 @@
+{
+  "format_version": 1,
+  "name": "クラシック・キャンペーン",
+  "contact": "Beamdog Technical Support",
+  "created_at": 1612190426,
+  "description": "",
+  "header_image": "assets/ari_h.jpg",
+  "campaigns": [
+    {
+      "name": "嘆きの死",
+      "uuid": "9d368f9d-b22c-40af-95c1-79960482be96",
+      "created_at": 1009843200,
+      "updated_at": 1009843200,
+      "description": "あなたは、ネヴァーウィンターの陰謀、裏切り、暗黒魔法の中心に身を置くことになる。呪われた疫病がネヴァーウィンターの都市を荒らしており、その治療法を求めて、危険な都市、怪物の巣くうダンジョン、そして未踏の荒野の奥深くを旅することになる。\n\n『嘆きの死』は元祖のキャンペーンで、前日譚と四つの章にまたがる。ネヴァーウィンター・ナイツの初期の特徴を多く取り入れ、多くの地域で、多彩なキャラクター、クエスト、悪党が登場する。\n\n開発: BioWare Corporation\n発売: 2002年6月18日\n\nレベル範囲: 1～20\n開始レベル: 1\nプレイヤー数: 1～4人\n言語: 英語、フランス語、ドイツ語、スペイン語、イタリア語、ポーランド語\n\nゲームの冒頭、かつて強大だったネヴァーウィンターの都市は、パニックと恐怖の巣窟と化している。嘆きの死と呼ばれる謎の疫病で数千人が死に、さらに数千人が感染している。流行がフェールーンの各地へ広がる危険があるため、ネヴァーウィンターの領主たちは検疫を宣言し、すべての移動を止める門を閉ざした。病人も健康な人も、城壁の中に閉じ込められた。\n\nレディ・アリベス・ド・ティルマランドは、都市内のすべての冒険者に呼びかけ、秩序を保ち、治療法を見つける手助けを求めている。名誉と富の約束が多くの人をアリベスの側へ集めたが、それもすべて無駄に終わる。日ごとに疫病は広がり、都市の貧しい区域を瞬く間に焼き尽くすように席巻している。多くの英雄を志した者が倒れ、治療法は見えない。",
+      "header_image": "assets/wd/wd_h.jpg",
+      "modules": [
+        "226fa48b-2960-439f-989c-7c4d3571dbfa",
+        "ea63400d-fa75-40e3-88f4-d6954cf2ee48",
+        "aa287e29-c259-4f0b-9e72-ab145ef5e46d",
+        "af945763-005f-43de-b541-53446cd8bb2d",
+        "d90c38f3-0f38-4c2f-ad19-af7e0132aa48",
+        "e6bf9ea6-3b36-4fce-9c52-00603bc636a0",
+        "78cc4e45-613d-4ad1-8394-342e6370e43a"
+      ]
+    },
+    {
+      "name": "アンドレンタイドの影",
+      "uuid": "86e4c70f-beb9-4a4a-be7c-fd5e3e5a639a",
+      "created_at": 1041379200,
+      "updated_at": 1041379200,
+      "description": "開発: BioWare Corporation\n発売: 2002年6月18日\n\nレベル範囲: 1～20\n開始レベル: 1\nプレイヤー数: 1～4人\n言語: 英語、フランス語、ドイツ語、スペイン語、イタリア語、ポーランド語\n\n改良された拡張版『アンドレンタイドの影』で、新たな冒険が始まる！ 主君から四つの古代の遺物を回収するよう命じられ、シルバー・マーチズから旅立ち、古の魔法文明の謎を解き明かせ。\n\n\n凍てついた荒野シルバー・マーチズの奥深く、ネヴァーウィンター市から遠く離れた開拓地に、崇敬されるドローガン師が住んでいる。数十年にわたるクエストと伝承の冒険によって鍛え上げられたこのドワーフの魔術師は、自らに挑む覚悟のある生徒たちに知恵を授ける。\n\n知恵の謎と凶暴な怪物の物語は、授業ごとに増えていく。何らかの通過儀礼への期待によってふくらんでいるかのようだ。次の謎めいた授業で、あなたはどんな知恵の核を得るだろうか？ 次のクエストで、どんな大胆な冒険を始めるだろうか？",
+      "header_image": "assets/sou/sou_h.jpg",
+      "modules": [
+        "f16d2815-b24f-4a2f-8617-c6982f259f50",
+        "bda75782-ceaf-4258-9b94-3b5bdcc32beb",
+        "69dbab4f-2d31-40dc-9568-7cb8360bb95a"
+      ]
+    },
+    {
+      "name": "アンダーダークの群れ",
+      "uuid": "7045f57b-ff38-4663-a7c0-5f160bdd55d6",
+      "created_at": 1072915200,
+      "updated_at": 1072915200,
+      "description": "この拡張は『アンドレンタイドの影』で始まった冒険を続ける。アンダーマウンテンの、ますます奇妙で敵意に満ちた深部へ踏み込み、集まりつつある邪悪に挑め。\n\nあなたは最近、影の界での長い滞在から脱出したばかりだ。その薄暗い次元での冒険があなたを、未熟な新人から熟練の冒険者へと変えた。界から脱出したことで、あなたは酒場の話題となり、あなたの冒険を真似しようとする、白昼夢の子どもたちの憧れとなった。\n\nウォーターディープの都市の下には、アンダーダークが広がっており、そこから闇の軍勢が湧き出して、この壮麗な都市を包囲している。あなたはウォーターディープを救うために到着し、そのことで、人間の英雄たちの物語から一歩踏み出し、伝説に名を残す真の英雄たちの中に加わることになる。\n\nレベル15～30\nプレイヤー数: 1人（シングルプレイのみ）\n言語: 英語、フランス語、ドイツ語、スペイン語、イタリア語、ポーランド語\n\nフェールーンでも屈指の大都市ウォーターディープは、あらゆる種族、あらゆる生き方の平和な町民が暮らす場所だ。\n\nしかし、ウォーターディープの下には、別の世界が横たわっている。それが、狂える魔術師ハラスターが築いた深いダンジョン、アンダーマウンテンだ。ハラスターはそこへ侵入する冒険者たちを、最も致死的な罠と最も危険な生き物で試す。運の良い者を除くすべての者が、その暗い広間の中で最期を迎える。\n\nこの足元の存在にもかかわらず、ウォーターディープの人々は十分に安全だと感じている。アンダーマウンテンへ入ることはできても、そこから何かが出てくることは滅多にないからだ。だが今、アンダーマウンテンのさらに下にも、別の世界が存在するという。影と邪悪の地、ただアンダーダークとして知られる場所だ。\n\nそこでは、邪悪なダークエルフ、ドロウが、地表の人々のほとんどが知らない他の地底の恐怖と並んで君臨している。\n\nそして今、ドロウがこれらの生き物の軍勢を率いて、ウォーターディープの通りへ押し寄せている。血と恐怖の戦役で、都市を地下から包囲しているのだ。最も暗い時に、ウォーターディープの領主たちは英雄を求める呼びかけを出した。このダークエルフとその同族を、彼らの土地で迎え撃てる者を。アンダーダークの群れを打ち倒せる者を。",
+      "header_image": "assets/hotu/hotu_h.jpg",
+      "modules": [
+        "3a81190c-d4aa-4d0d-86a7-85cb2e46fefd",
+        "7f2d00c9-d9e9-474f-b77e-a4a3cf05bff8",
+        "72b5ae17-0332-41ae-8c83-d0aefebb8d20"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "uuid": "226fa48b-2960-439f-989c-7c4d3571dbfa",
+      "name": "序章",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "created_at": 1009843200,
+          "identifier": "Prelude"
+        }
+      ],
+      "header_image": "assets/wd/wd_prelu_h.png",
+      "description": "レディ・アリベス自らが、あなたを訓練に来るよう学院に招待状を送るよう命じた。\n\nレベル1\nプレイヤー数: 1人（シングルプレイのみ）\n\nこのモジュールは『嘆きの死』キャンペーン、そしてネヴァーウィンター・ナイツのゲームへの導入となる。軽い物語と、ゲームプレイの手引きや目標が含まれている。\n\nマルチプレイのゲームは、レベル3のキャラクターで第1章の冒頭から始めるべきだ。\n\n\n凍てついた北。フェールーンの高原の向こうに広がる、厳しく容赦のない辺境に与えられた名だ。蛮族の氏族と巨人の部族が荒野をさまよい、獰猛なドラゴンが空を支配する、荒涼とした荒野。しかし、凍てつく野蛮の中に、文明の砦が立っている。北の宝石、ネヴァーウィンター市だ。\n\n都市の高い城壁の内側で、勇敢で屈強な者たちが、伝説の英雄であるナッシャー卿アラゴンダーの導きと庇護のもとに、この荒涼とした地での暮らしを切り開いている。だが、どれほどの勇気をもってしても立ち向かえないものが、いくつかある。\n\n激しい疫病が都市を席巻した。乞食の巣で始まった恐ろしい病だ。やがてネヴァーウィンター全体が嘆きの死に触れることになる。その病は治療されることがなかった。パニックが起こった。通りは暴力で沸き立った。北の宝石は膝を屈せざるを得なかった。ネヴァーウィンターを救うため、ティールのパラディンであり、ナッシャー卿の右腕である、レディ・アリベス・ド・ティルマランドが、勇者を求める呼びかけを発した。\n\n英雄を志す者たちが、その呼びかけに応えて殺到した。ある者は栄光と名誉の約束に引かれ、ある者は金の誘惑に引かれた。最も大きな可能性を持つ者たちは学院に迎え入れられ、ネヴァーウィンターの最も優れた頭脳のもとで訓練と研究を受けた。すべては、嘆きの死と、その背後にあるかもしれない邪悪な勢力から都市を救う勇者が現れることを願ってのことだ。",
+      "author": "BioWare",
+      "multiplayer": true
+    },
+    {
+      "uuid": "ea63400d-fa75-40e3-88f4-d6954cf2ee48",
+      "name": "第1章",
+      "versions": [
+        {
+          "version": "1.0.6",
+          "created_at": 1009843200,
+          "identifier": "Chapter1"
+        }
+      ],
+      "header_image": "assets/wd/wd_chap1_h.png",
+      "description": "ネヴァーウィンターの検疫は、嘆きの死の拡大をほとんど止められていない。篝火が昼も夜も燃え続け、都市の警備隊が死者を処分しているが、死体は積み上がる一方だ。\n\nレベル3～8\nプレイヤー数: 1～4人（シングルプレイ、またはマルチプレイの協力）\n\nこのモジュールは、学院への襲撃の直後から始まる。失われたウォーターディープの生き物たちを救うため、冒険者の助けが求められている。\n\n\n一度の残虐な襲撃で、学院の者たちが抱いていた希望は、ほとんど消されてしまった。ウォーターディープの生き物たちとともに希望は消え失せ、恐ろしい病の重みが再び都市にのしかかった。\n\nさらに背筋を凍らせるのは、ネヴァーウィンターを内側から滅ぼそうとする敵がいるという、ささやかな噂が事実だったことだ。ただ、虐殺の責任者が誰なのかは、まだ分かっていない。\n\nそれでも、わずかな希望の光は残っていた。攻撃で全員が死んだわけではなかったからだ。学院の血なまぐさい惨劇の中から、一人の生存者が進み出た。この最も暗い時に松明を掲げる勇者だ。",
+      "screenshots": [],
+      "author": "BioWare",
+      "multiplayer": true
+    },
+    {
+      "uuid": "aa287e29-c259-4f0b-9e72-ab145ef5e46d",
+      "name": "第1章 エンディング",
+      "hidden": true,
+      "versions": [
+        {
+          "version": "1.0",
+          "created_at": 1009843200,
+          "identifier": "Chapter1E"
+        }
+      ],
+      "header_image": "assets/wd/wd_chap1_h.png",
+      "description": 0,
+      "screenshots": [],
+      "author": "BioWare",
+      "multiplayer": true
+    },
+    {
+      "uuid": "af945763-005f-43de-b541-53446cd8bb2d",
+      "name": "第2章",
+      "versions": [
+        {
+          "version": "1.0",
+          "created_at": 1009843200,
+          "identifier": "Chapter2"
+        }
+      ],
+      "header_image": "assets/wd/wd_chap2_h.png",
+      "description": "ナッシャーの軍勢の多くは、都市の秩序を回復すべく急いでいる。ネヴァーウィンターの混乱は明らかで、飢えた北の地には多くの捕食者がいる。疫病の発端となった教団の所在を突き止めるのは、あなたの役目だ。\n\nレベル7～15\nプレイヤー数: 1～4人（シングルプレイ、またはマルチプレイの協力）\n\nこのモジュールは第1章の出来事の後を引き継ぎ、ネヴァーウィンターの英雄が疫病を起こした教団を捜す。\n\n\nデスターへの罰は残酷だったが、その死がもたらした満足はわずかだった。嘆きの死の恐怖は、その処刑で元に戻ることはなかった。苦しんだ人々は、今や互いに牙をむいた。彼らは責めるべき誰かを求め、デスターの最も親しい友、フェンシックにそれを見いだした。法の文字は彼を怠慢と認め、暴徒の血への渇きを鎮めるための生け贄として絞首刑にされた。\n\n判決が不当だと考えた者もいたが、彼らは黙っていた。義務は全員が一つになって行動することを求めた。今は忠誠が分かれる時ではなかった。デスターの裏切りの背後にいた教団は、まだ見つけ出されていなかった。捜索は沿岸の町ポート・ラストへ至った。ここから、ネヴァーウィンターの英雄たちは嘆きの死の背後にいる者たちの捜索を続け、復讐を遂げるのだ。",
+      "screenshots": [],
+      "author": "BioWare",
+      "multiplayer": true
+    },
+    {
+      "uuid": "d90c38f3-0f38-4c2f-ad19-af7e0132aa48",
+      "name": "第2章 エンディング",
+      "hidden": true,
+      "versions": [
+        {
+          "version": "1.0",
+          "created_at": 1009843200,
+          "identifier": "Chapter2E"
+        }
+      ],
+      "header_image": "assets/wd/wd_chap2_h.png",
+      "description": 0,
+      "screenshots": [],
+      "author": "BioWare",
+      "multiplayer": true
+    },
+    {
+      "uuid": "e6bf9ea6-3b36-4fce-9c52-00603bc636a0",
+      "name": "第3章",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "created_at": 1009843200,
+          "identifier": "Chapter3"
+        }
+      ],
+      "header_image": "assets/wd/wd_chap3_h.png",
+      "description": "ルスカン軍がアリベスを先頭にネヴァーウィンターへ進軍している。通る先々で土地を荒らし、後には破壊だけを残していく。\n\nレベル13～17\nプレイヤー数: 1～4人（シングルプレイ、またはマルチプレイの協力）\n\n\n魔術の大塔の内部で、ついに敵の正体が明らかになった。狂人であり預言者である、マウグリム・コロシルだ。嘆きの死の張本人であり、この暴露によって、二度目の裏切りが明らかになった。\n\nアリベスは、恋人の処刑に狂わされ、マウグリムの大義に加わって復讐を求めた。二人は共に恐ろしい軍勢を集め、ネヴァーウィンターへ攻め下る準備を整えた。\n\nだが、都市にはさらに大きな邪悪が迫っていた。力の言葉、遠い昔に忘れられた古代魔法の遺物を、マウグリムの配下が求め、北の地に破滅をもたらそうとしていた。\n\nもしマウグリムが力の言葉を先に見つけてしまえば、北の都市は必ず陥落する。だからこそ、ネヴァーウィンターの勇者たちは、この失われた遺物を掘り出すため、ウスガルド族の北の荒地へ送られた。",
+      "screenshots": [],
+      "author": "BioWare",
+      "multiplayer": true
+    },
+    {
+      "uuid": "78cc4e45-613d-4ad1-8394-342e6370e43a",
+      "name": "第4章",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "created_at": 1009843200,
+          "identifier": "Chapter4"
+        }
+      ],
+      "header_image": "assets/wd/wd_chap4_h.png",
+      "description": "レベル15～20\nプレイヤー数: 1～4人（シングルプレイ、またはマルチプレイの協力）\n\n力の言葉、創造者種族の道具。ヘイドララインは、それが世界を形作れるかのように語った。そして実際にそうだったのかもしれない。これらを手に入れれば、勝利は遠くないはずだった、そう考えられていた。\n\nアーリン・ゲンドが古代の遺物を探している間に、マウグリムの軍勢はネヴァーウィンターへの攻撃を強めた。彼らの暗黒魔法と圧倒的な数は、すぐに守備隊を押し流した。裏切り者のアリベスは、城壁が破られた時に先頭に立っていた。\n\n力の言葉は、かつてネヴァー城の中で安全だと思われていたが、敵の手に落ちる危険にさらされていた。そして侵攻の背後には、さらに大きな邪悪、古の種族の女王モラグが目覚めていた。",
+      "screenshots": [],
+      "author": "BioWare",
+      "multiplayer": true
+    },
+    {
+      "uuid": "f16d2815-b24f-4a2f-8617-c6982f259f50",
+      "name": "第1章",
+      "versions": [
+        {
+          "version": "1.0",
+          "created_at": 1041379200,
+          "identifier": "XP1-Chapter 1"
+        }
+      ],
+      "header_image": "assets/sou/sou_chap1_h.png",
+      "description": "レベル1～7\nプレイヤー数: 1～4人（シングルプレイ、またはマルチプレイの協力）\n\nヒルトップは、シルバー・マーチズと呼ばれる北の荒野の最も辺境な地域に点在する、多くの小さな村の一つだ。あまりに寒く人を寄せつけない場所を、自ら住処に選ぶ者は少ない。新しい人生を求める者か、過去から逃げたい者だけだ。\n\nあなたの師匠であるドローガン師は、一生の冒険の末にヒルトップに落ち着くことを選んだ。ここで彼は、あなたとほかの将来有望な少数の者たちに、知識を授けた。\n\nここは、闇に潜む邪悪が訪れる場所であり、その背後には、あなた自身の目的を完全に実現させるか、永久に消し去る不吉な意図がある。",
+      "screenshots": [],
+      "author": "BioWare",
+      "multiplayer": true
+    },
+    {
+      "uuid": "bda75782-ceaf-4258-9b94-3b5bdcc32beb",
+      "name": "幕間",
+      "versions": [
+        {
+          "version": "1.0",
+          "created_at": 1041379200,
+          "identifier": "XP1-Interlude"
+        }
+      ],
+      "header_image": "assets/sou/sou_inter_h.png",
+      "description": "レベル7～9\nプレイヤー数: 1～4人（シングルプレイ、またはマルチプレイの協力）\n\n隊商はヒルトップを出ると、ゆっくりと進む。雪に覆われた丘の中を何週間も歩いたのち、ついにアウナロッホ砂漠の広大な荒野が目の前に開ける。\n\nここは干からびた土地で、かつての偉大なネセリル帝国の骨だと言われている。その完全な破壊は、時代の流れの中で失われた謎である。",
+      "screenshots": [],
+      "author": "BioWare",
+      "multiplayer": true
+    },
+    {
+      "uuid": "69dbab4f-2d31-40dc-9568-7cb8360bb95a",
+      "name": "第2章",
+      "versions": [
+        {
+          "version": "1.0",
+          "created_at": 1041379200,
+          "identifier": "XP1-Chapter 2"
+        }
+      ],
+      "header_image": "assets/sou/sou_chap2_h.png",
+      "description": "レベル9～12\nプレイヤー数: 1～4人（シングルプレイ、またはマルチプレイの協力）\n\nミサラーは、ついに彼女のものとなった。次に続くのは、最古のネセリルの儀式だ。時の流れに失われたが、ヘウロディスが砂の中から掘り出し、今や彼女はミサラーの力を完全に引き出すために用いている。\n\nアンドレンタイドが彼女の呼びかけに応えるのは、時間の問題にすぎないと分かっている。ミサラーの力は都市を強制的に起き上がらせ、アウナロッホの砂の中をゆっくりと昇らせ、はるか昔にそうしたように、空へ舞い上がらせる。",
+      "screenshots": [],
+      "author": "BioWare",
+      "multiplayer": true
+    },
+    {
+      "uuid": "3a81190c-d4aa-4d0d-86a7-85cb2e46fefd",
+      "name": "第1章",
+      "versions": [
+        {
+          "version": "1.0",
+          "created_at": 1072915200,
+          "identifier": "XP2_Chapter1"
+        }
+      ],
+      "header_image": "assets/hotu/hotu_chap1_h.png",
+      "description": "レベル15\nプレイヤー数: 1人（シングルプレイのみ）",
+      "screenshots": [],
+      "author": "BioWare",
+      "multiplayer": true
+    },
+    {
+      "uuid": "7f2d00c9-d9e9-474f-b77e-a4a3cf05bff8",
+      "name": "第2章",
+      "versions": [
+        {
+          "version": "1.0",
+          "created_at": 1072915200,
+          "identifier": "XP2_Chapter2"
+        }
+      ],
+      "header_image": "assets/hotu/hotu_chap2_h.png",
+      "description": "レベル18\nプレイヤー数: 1人（シングルプレイのみ）",
+      "screenshots": [],
+      "author": "BioWare",
+      "multiplayer": true
+    },
+    {
+      "uuid": "72b5ae17-0332-41ae-8c83-d0aefebb8d20",
+      "name": "第3章",
+      "versions": [
+        {
+          "version": "1.0",
+          "created_at": 1072915200,
+          "identifier": "XP2_Chapter3"
+        }
+      ],
+      "header_image": "assets/hotu/hotu_chap3_h.png",
+      "description": "レベル22\nプレイヤー数: 1人（シングルプレイのみ）",
+      "screenshots": [],
+      "author": "BioWare",
+      "multiplayer": true
+    },
+    {
+      "name": "アイスウィンド・デイルの破滅",
+      "uuid": "6579e996-5053-4c6c-ab22-16091e413095",
+      "versions": [
+        {
+          "version": "1.02a",
+          "created_at": 1742116708,
+          "identifier": "Neverwinter Nights - Doom of Icewind Dale"
+        }
+      ],
+      "header_image": "assets/doiwd/doiwd_h.jpg",
+      "description": "20年以上を経て、ネヴァーウィンターの英雄の物語が、ついに続く。『タイラント・オブ・ザ・ムーンシー』の主任デザイナーであり、ファンタジー作家でもあるLuke Scullによる、この壮大な新たな冒険で。\n\n開発: Creative Titan Limited\n\n開始レベル: 任意（キャラクターは自動的にレベル10に設定される）\nプレイヤー数: 1\n言語: 英語\n\nアイスウィンド・デイルの十の町で、ネヴァーウィンターの英雄が目を覚ます。最近の記憶を奪われ、正体不明の力によって死ぬように放置された英雄は、誘拐の真相を求めながら、デイルを襲う恐ろしい脅威を生き延びねばならない。彼らが発見する答えは、フォーゴトン・レルムの運命そのものを形作ることになる。\n\n悪名高いアイスウィンド・デイルの北極圏の荒野を探索せよ。凍土と氷の荒れ地を進みながら、雪のゴブリン、氷のトロル、イエティ、さらに恐ろしいものと戦い、怒りに満ちた神を北の地へ解き放つ邪悪な陰謀を暴け。古い仲間と新しい仲間の助けがあって初めて、伝説のネヴァーウィンターの英雄は記憶を取り戻し、『アイスウィンド・デイルの破滅』を防ぐことができる……\n\n特徴:\n- 10～15時間以上のゲームプレイを持つ大規模なDLC\n- ワールドマップを移動し、アイスウィンド峠、ドワーフの谷、レグヘッド氷河を含むアイスウィンド・デイルの14の地域を探索。名高い十の町を幾つも訪れよう！\n- パーティに加える5人の異なる仲間を募集。元の『嘆きの死』キャンペーンと『ムーンシーの暴君たち』の登場人物も含む\n- 新しいクリーチャーの肖像を含む、14の新しい怪物\n- 16の新しい音楽曲と24の新しい環境の曲が、アイスウィンド・デイルのその壮麗な美しさを生き生きと描き出す\n- 原作キャンペーンの公式続編であり、『アンドレンタイドの影』、『アンダーダークの群れ』、そしてOssian Studiosのキャンペーンともつながる\n\n『アイスウィンド・デイルの破滅』の購入は、『ブレイズ・オブ・ネセリル』キャンペーンの残りの開発を支援することになる。これは、ネヴァーウィンターの英雄の物語の壮大な続編であり、『ネヴァーウィンター・ナイツ』とそのコミュニティへの愛の手紙である。",
+      "screenshots": [
+        "assets/doiwd/ss_01.jpg",
+        "assets/doiwd/ss_02.jpg",
+        "assets/doiwd/ss_03.jpg",
+        "assets/doiwd/ss_04.jpg",
+        "assets/doiwd/ss_05.jpg",
+        "assets/doiwd/ss_06.jpg",
+        "assets/doiwd/ss_07.jpg",
+        "assets/doiwd/ss_08.jpg",
+        "assets/doiwd/ss_09.jpg",
+        "assets/doiwd/ss_10.jpg"
+      ],
+      "author": "Creative Titan",
+      "purchase": {
+        "links": [
+          {
+            "image": "assets/stores/steam_wide.png",
+            "url": "https://store.steampowered.com/app/3093340"
+          },
+          {
+            "image": "assets/stores/gog_wide.png",
+            "url": "https://www.gog.com/game/neverwinter_nights_doom_of_icewind_dale"
+          }
+        ]
+      },
+      "multiplayer": false
+    },
+    {
+      "name": "ムーンシーの暴君たち",
+      "uuid": "4afda38b-68e9-4b35-a361-32117e78c778",
+      "versions": [
+        {
+          "version": "2.5",
+          "created_at": 1566338400,
+          "identifier": "Neverwinter Nights - Tyrants of the Moonsea"
+        }
+      ],
+      "description": "悪名高きゾンティルキープを含む、危険な地域ムーンシーを探索せよ！ 徒歩と馬で、コーマンソールとサールの暗く神秘的な土地を旅し、船で海賊の横行する海を渡り、船と船の戦いに挑め。想像を絶する力を持つ怪物の敵と遭遇し、椅子の縁に座らせ続ける、ハイレベルな冒険へ。ムーンシーの古い鬨の声のとおり：「挑め……そして用心せよ！」\n\nフォーゴトン・レルムの危険なムーンシー地域を舞台にした、20時間以上のハイレベルな冒険！ 新しい怪物、新しいタイルセット、35分の新しい音楽、そして1,000行の新しいキャラクターのボイスを収録。\n\n開発: Ossian Studios\n原作モジュール: Luke Scull\n\n開始レベル: 15（手動または自動）\nプレイヤー数: 1人（シングルプレイのみ）\n言語: 英語\n\n\nムーンシーという厳しい辺境の地は、悪魔に包囲されている。謎めいた教団が現れ、死と破壊を目論んでいる。混乱の中、強力な都市国家と、その暴君的な支配者との間で戦争が迫っている。ドワーフの商人マドックとともに、あなたは年で最悪の吹雪が襲う頃にヴォーンラーの町へ近づく。やがて、伝説的で古の邪悪による、ムーンシーの完全な消滅を防げるのはあなただけだと知ることになる……\n\nOssian Studiosが開発し、Luke Scullの原作モジュールに基づく、この新しく強化された『タイラント・オブ・ザ・ムーンシー』は、以前のプレミアムモジュールに、70%多い物語とゲームプレイ、そして大量の新しい美術と音響コンテンツを加えたものだ。\n\n特徴:\n- 拡張規模のハイレベルな冒険で、20時間以上のゲームプレイ\n- ワールドマップを使い、ゾンティルキープ、コーマンソール、サール、そして有力な都市国家を含む、ムーンシー地域の18の地域を探索\n- パーティに加える5人の異なる仲間を募集\n- 新しい怪物5種と戦う\n- 14の新しいキャラクターの肖像\n- 激しい戦闘曲を含む、35分の心躍る新しい音楽\n- 1,000行の新しいキャラクターの声の吹き替え\n\nこのモジュールには多くの戦闘が含まれており、強い武力を持たないプレイヤーキャラクターには厳しい挑戦となる可能性がある。",
+      "header_image": "assets/totm/totm_h.jpg",
+      "screenshots": [
+        "assets/totm/totm_assassin_cliffs.jpg",
+        "assets/totm/totm_assassin_dusk.jpg",
+        "assets/totm/totm_elventree.jpg",
+        "assets/totm/totm_golem_Battle.jpg",
+        "assets/totm/totm_half-dragon.jpg",
+        "assets/totm/totm_hezrou.jpg",
+        "assets/totm/totm_horses.jpg",
+        "assets/totm/totm_kur-tharsu.jpg",
+        "assets/totm/totm_melvaunt.jpg",
+        "assets/totm/totm_mulmaster.jpg",
+        "assets/totm/totm_outside_yulash.jpg",
+        "assets/totm/totm_sea_battle.jpg",
+        "assets/totm/totm_thentia.jpg",
+        "assets/totm/totm_zhentil_keep.jpg"
+      ],
+      "author": "Ossian Studios",
+      "purchase": {
+        "links": [
+          {
+            "image": "assets/stores/beamdog_wide.png",
+            "url": "https://store.beamdog.com/products/neverwinter-nights-enhanced-edition-tyrants-of-the-moonsea"
+          },
+          {
+            "image": "assets/stores/steam_wide.png",
+            "url": "https://store.steampowered.com/app/1143400"
+          },
+          {
+            "image": "assets/stores/gog_wide.png",
+            "url": "https://www.gog.com/game/neverwinter_nights_tyrants_of_the_moonsea"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ダガーフォードの闇",
+      "uuid": "feaaa8d7-886c-4c72-9e9b-1347dafb14e4",
+      "versions": [
+        {
+          "version": "1.0",
+          "created_at": 1527804000,
+          "identifier": "Neverwinter Nights - Darkness over Daggerford"
+        }
+      ],
+      "header_image": "assets/dod/dod_h.jpg",
+      "description": "多くの人にとって、ダガーフォードの町は取るに足りない存在だ。だが、他の人々にとっては、計り知れない価値がある。近くの大都市、ウォーターディープとバルダーズ・ゲートは、この眠たげな町で煮えたぎっているものに、肩越しの目を向けたほうがいい。ダガーフォードを取り巻く暗い謎を探る覚悟をせよ……\n\n城壁に囲まれたダガーフォードの町を探索し、大胆な仲間を最大二人まで募集して、ソード・コーストの周辺地域へ踏み出し、危険な秘密を解き明かし、隠された敵と戦い、そして帰るべき本拠地を見つけよ。フェールーンの世界がかつて知る中でも最も強力で悪名高い組織と剣を交えよ、この壮大な25時間以上のダンジョンズ＆ドラゴンズのモジュールで。\n\n開発: Ossian Studios Inc.\n発行: Beamdog\n\n開始レベル: 8\n（手動または自動でレベルを上げる）\nプレイヤー数: 1人（シングルプレイのみ）\n言語: 英語\n\n\nウォーターディープとバルダーズ・ゲートの間には、活気のあるダガーフォードの町がある。交易路沿いの商人や冒険者にとって、旅の休憩地だ。\n\nしかし、ダガーフォードは恐ろしい悲劇に見舞われた。公爵プウィル・グレートシャウトが死んだのだ。狩りの最中に恐ろしい獣に殺されたが、その死をめぐる状況は……怪しい。\n\nダガーフォードの人々は皆、その死を悼んでいる。\n\nそして今、マタガル・ブゴという富裕な商人が町議会から身を起こし、町の新たな指導者となった。彼はダガーフォード男爵を名乗り、「見通しは輝かしい！」と宣言して、ダガーフォードを、ウォーターディープにさえ匹敵する次の交易都市にしようと野望を抱く。\n\nしかし、町を取り巻く土地からは、奇妙な知らせが広まり始めた。交易路の隊商を襲う盗賊が増え、家畜が白昼堂々と消える光景も目撃されている。\n\nダガーフォードの民兵隊は、これらの問題に対する答えを見つけられず、その責任者は謎のままだ。公爵がいなくなった今、多くの人が信じたがるほど、ダガーフォードの見通しは「輝かしい」ものではないのかもしれない。\n\n特徴:\n- 拡張規模の冒険で、25時間以上のゲームプレイ\n- ワールドマップでソード・コーストに沿った15の地域を探索し、それぞれに固有の冒険が詰まっている\n- 要塞を築いて、カスタマイズし、新たなクエストを発見\n- 12の新しい音楽曲\n- 12の新しいキャラクターの肖像\n- 主要キャラクターの新しい声の吹き替え\n- 元の『ダークネス・オーバー・ダガーフォード』から500近いゲームプレイの改良！",
+      "screenshots": [
+        "assets/dod/dod_arch.jpg",
+        "assets/dod/dod_baator.jpg",
+        "assets/dod/dod_bandit_attack.jpg",
+        "assets/dod/dod_beach.jpg",
+        "assets/dod/dod_docks_02.jpg",
+        "assets/dod/dod_doom_gaze.jpg",
+        "assets/dod/dod_graves.jpg",
+        "assets/dod/dod_icestorm.jpg",
+        "assets/dod/dod_lizardfolk_village.jpg",
+        "assets/dod/dod_night_fight_02.jpg",
+        "assets/dod/dod_skully.jpg",
+        "assets/dod/dod_swamp_vermin.jpg"
+      ],
+      "author": "Ossian Studios",
+      "purchase": {
+        "links": [
+          {
+            "image": "assets/stores/beamdog_wide.png",
+            "url": "https://store.beamdog.com/products/neverwinter-nights-enhanced-edition-darkness-over-daggerford"
+          },
+          {
+            "image": "assets/stores/steam_wide.png",
+            "url": "https://store.steampowered.com/app/854960"
+          },
+          {
+            "image": "assets/stores/gog_wide.png",
+            "url": "https://www.gog.com/game/neverwinter_nights_darkness_over_daggerford"
+          }
+        ]
+      }
+    },
+    {
+      "name": "フリアエの暗い夢",
+      "uuid": "51d5651d-e5ba-417f-b3f5-096f104b992f",
+      "versions": [
+        {
+          "version": "1.0",
+          "created_at": 1585004400,
+          "identifier": "Neverwinter Nights - Dark Dreams of Furiae"
+        }
+      ],
+      "header_image": "assets/ddof/ddof_h.jpg",
+      "screenshots": [
+        "assets/ddof/ss_046fa55e883b8e5c3fdf91444305044ad0bb764c.1920x1080.jpg",
+        "assets/ddof/ss_04e854107b24eb68813dc9ddc6c4c75d00d7757f.1920x1080.jpg",
+        "assets/ddof/ss_1b821541c943b78803357d4179be5c012605b325.1920x1080.jpg",
+        "assets/ddof/ss_28672a937f429417e678f71569f6aff1d4e3f922.1920x1080.jpg",
+        "assets/ddof/ss_328d520ef8584444c7b40f6b5d3beb00baa6fe4b.1920x1080.jpg",
+        "assets/ddof/ss_3e0313d272acbbabde2542f48c42911b17c8211c.1920x1080.jpg",
+        "assets/ddof/ss_40fd88727e8efddebc81fcdd6c77685f602ee0e1.1920x1080.jpg",
+        "assets/ddof/ss_45f1b45f4a4a7026d72bc260b992e74301ae5dc4.1920x1080.jpg",
+        "assets/ddof/ss_674bb4a503c836ad1431f2212896a21dddb611c9.1920x1080.jpg",
+        "assets/ddof/ss_8806df86b89aaa0c7457ae800feba94423de5be7.1920x1080.jpg",
+        "assets/ddof/ss_8d176e2b5cc5023af323e58f3ff14dc06d13969f.1920x1080.jpg",
+        "assets/ddof/ss_e461b5a9eec2f9f5bdeef7449caf6df2224c2c19.1920x1080.jpg"
+      ],
+      "author": "Silverstring Media\nPhantom Compass",
+      "description": "『ダーク・ドリームズ・オブ・フリアエ』は、『ネヴァーウィンター・ナイツ：エンハンスド・エディション』のためのファンタジーRPGモジュールだ。このモジュールのキャラクターと出来事は、公式のダンジョンズ＆ドラゴンズのテーブルトークキャンペーン『バルダーズ・ゲート：デセント・イントゥ・アヴェルヌス』と符合する。\n\n開発: Silverstring Media & Phantom Compass\n\n開始レベル: 5\nプレイヤー数: 1～3人（シングルプレイ、またはマルチプレイの協力）\n言語:\n\n特徴:\n- ネヴァーウィンター・ナイツ：エンハンスド・エディションのための、まったく新しいゲームプレイ10時間\n- ソロとマルチの協力プレイ\n- オリジナルの音楽スコア\n- レベル5からレベル8までのキャラクター\n- 時間が重要：昼夜のサイクルは進み続け、あなたの選択が新たな出来事を生む\n- 毎日のニュースシートがあなたの決断に応じて変化し、冒険の手がかりを与える\n- プレーンズケイプのD&Dキャンペーン世界に基づく\n- 出来事は公式のD&Dテーブルトークキャンペーン『バルダーズ・ゲート：デセント・イントゥ・アヴェルヌス』と符合する。",
+      "purchase": {
+        "links": [
+          {
+            "image": "assets/stores/beamdog_wide.png",
+            "url": "https://store.beamdog.com/products/neverwinter-nights-enhanced-edition-dark-dreams-of-furiae"
+          },
+          {
+            "image": "assets/stores/steam_wide.png",
+            "url": "https://store.steampowered.com/app/1247750"
+          },
+          {
+            "image": "assets/stores/gog_wide.png",
+            "url": "https://www.gog.com/game/neverwinter_nights_dark_dreams_of_furiae"
+          }
+        ]
+      },
+      "multiplayer": true
+    },
+    {
+      "name": "ソード・コーストの海賊",
+      "uuid": "5f9957ff-034b-43a9-8e7a-ad74f258f02a",
+      "versions": [
+        {
+          "version": "1.0",
+          "created_at": 1136073600,
+          "identifier": "Neverwinter Nights - Pirates of the Sword Coast"
+        }
+      ],
+      "header_image": "assets/potsc/potsc_h.jpg",
+      "description": "海賊、オウム、そして危難の物語！ ミッドナイト・ローズ号の商船の船乗りとして、南への長い旅に出る前に物資を集めるため、あなたはネヴァーウィンターに立ち寄った。非常に奇妙な出来事が続き、クジラほどの大きさの陰謀が少しずつ解けていく。大海原での剣豪の冒険に乗り出そう。ポリーは冒険がしたい？\n\nこの壮大な航海の旅を、一人で、あるいは友人とのマルチプレイでも楽しめ！ 海賊、オウム、危難の陽気な物語の中で、剣豪の生活を生きよう！ フォーゴトン・レルムのキャンペーン世界で人気の高いソード・コースト地域を探索せよ。\n\n設計:\n  Keith Hayward\n  Rob Bartel\n開発: BioWare Corporation\n\n開始レベル: 5～10\nプレイヤー数: 1～6人\n言語:\n\n特徴:\n- 公式キャンペーンの出来事から立ち直りつつあるネヴァーウィンターの港で冒険を始める\n- 複数の結末、対話型の従者、そして陽気で悲しい物語を体験！\n- 10人の候補の船乗りから、忠実で頑丈な乗組員を作り上げる！\n- 書き手・開発者はBioWareの専属チームが担当\n- モッド・コミュニティの人気者、DLAによる膨大な新しい美術を堪能！\n- コミュニティの作曲家David Johnが作曲した、さらに素晴らしい音楽を楽しめ！\n- 8～12時間のゲームプレイ（当社史上最大のプレミアムモジュール）\n\nこの冒険はキャラクターのレベルに合わせて調整される。レベル4以下のキャラクターは自動的にレベル5に設定される。",
+      "screenshots": [
+        "assets/potsc/ss_71883616601998268113cd749f461e1e67c1ff3f.1920x1080.jpg",
+        "assets/potsc/ss_7c51ee588066d88b3105703edc102db1d1337cd7.1920x1080.jpg",
+        "assets/potsc/ss_aae0afa609f5b58cfc58ab5712c22aaa4be74ab8.1920x1080.jpg",
+        "assets/potsc/ss_b10fa23643e9e2f0644a77364f6e68d9125df399.1920x1080.jpg",
+        "assets/potsc/ss_b87bf551a439ea129c1d40d3f41798aedd6056bb.1920x1080.jpg",
+        "assets/potsc/ss_c5529dfb4ab508b9b23bb9a4c088bab78ed50300.1920x1080.jpg",
+        "assets/potsc/ss_f8a18a145dbfa2bf73f79ba87a1ad75e3535196d.1920x1080.jpg"
+      ],
+      "author": "BioWare",
+      "purchase": {
+        "links": [
+          {
+            "image": "assets/stores/beamdog_wide.png",
+            "url": "https://store.beamdog.com/products/neverwinter-nights-enhanced-edition-dark-dreams-of-furiae"
+          },
+          {
+            "image": "assets/stores/steam_wide.png",
+            "url": "https://store.steampowered.com/app/1247750"
+          },
+          {
+            "image": "assets/stores/gog_wide.png",
+            "url": "https://www.gog.com/game/neverwinter_nights_dark_dreams_of_furiae"
+          }
+        ]
+      },
+      "multiplayer": true
+    },
+    {
+      "name": "コーミアのワイバーンの王冠",
+      "uuid": "fe1ea75b-9c2f-4247-9769-0ce4243cca95",
+      "versions": [
+        {
+          "version": "1.0",
+          "created_at": 1136073600,
+          "identifier": "Neverwinter Nights - Wyvern Crown of Cormyr"
+        }
+      ],
+      "header_image": "assets/wcoc/wcoc_h.jpg",
+      "description": "あなたの生まれた土地であり、あなたが愛する土地コーミアは、這い寄る病害に傷つき、荒らされている。かつて緑だった畑は茶色く枯れ、農場や村の住居からは煙が上がり、崩れかけて朽ちている。\n\nあなたは、戦争の過去から家族の暮らしを立て直す手助けをするため、故郷へ戻ってきた。争いの土地にようやく平和が戻ったように見えても、無法者は荒野に潜み、ヒュラックの森には奇妙な静寂が降りている……その静寂は、迫りくる闇の警告だ。\n\n完全に乗馬可能な馬でコーミア王国を探索し、トーナメントに参加し、とどろく対戦相手と馬上槍試合をせよ。\n\n開発: DLA Team\n\n開始レベル: 6または7（自動または手動でレベル設定）\nプレイヤー数: 1人（シングルプレイのみ）\n\n\nコーミアは、あなたが旅立った時の土地とは違う場所だ。冒険に出た時、コーミアは安定のオアシスだった。長く平和な統治を続けたアズーン4世の下で、王国は繁栄していた。旅の途中で戦争の噂が耳に入り、あなたは急いで戻ったが、コーミアはまるで別物になっていた。\n\n勝利と平和は、大きな代償を払って訪れたのだ。\n\nしかし、東ではセンビアの民が騒ぎ立て、北では奇妙な沈黙が広がり、森の縁では無法がはびこっている。コーミアの苦難は、まだ終わるどころではない……\n\n特徴:\n- 流れるようなマント、タバード、ロングコートを初めて見せる、初のプレミアムモジュール\n- 広範な新しい美術、新しいクリーチャー、二つの新しいタイルセット、そして拡張されたTir na nogタイルセット（1200以上のタイルからなる大規模な田園/城/村のセット）\n- 新しい上級職、パープル・ドラゴン・ナイトを搭載\n- 開始レベル6または7。新しいキャラクターは自動的にレベルアップ\n- 敬愛されるコミュニティのDLA開発チームによる、物語に没頭させる筋書きを中心に作られた、18～20時間の豊かなシングルプレイヤー体験\n\n休息: 1時間ごとに1回（宿屋を除く）\n死亡: 仲間がいなければ永続\n復活の罰: 小さいXP\n種族: 任意\nクラス: 戦士系向け\n備考: 奇妙な対話を避けるため、キャラクターは姓と名を一つずつ持つべき\nフォーゴトン・レルムの神の中には恩恵を与えるものもある。選ばなければ、モジュールがあなたの属性に基づいて一つを自動的に割り当てる。",
+      "screenshots": [
+        "assets/wcoc/ss_0c807188b4d197955a4d807b431858435d197ed3.1920x1080.jpg",
+        "assets/wcoc/ss_604addaf869b562bbce9170de9fc3ca4b7a8a16c.1920x1080.jpg",
+        "assets/wcoc/ss_aafa3d0a926c4e149e954454ea0d65426e7758df.1920x1080.jpg",
+        "assets/wcoc/ss_fc45b756832567528120b22516d33ae0d0745ce1.1920x1080.jpg"
+      ],
+      "author": "BioWare",
+      "purchase": {
+        "links": [
+          {
+            "image": "assets/stores/beamdog_wide.png",
+            "url": "https://store.beamdog.com/products/neverwinter-nights-wyvern-crown-of-cormyr"
+          },
+          {
+            "image": "assets/stores/steam_wide.png",
+            "url": "https://store.steampowered.com/app/737001"
+          },
+          {
+            "image": "assets/stores/gog_wide.png",
+            "url": "https://www.gog.com/game/neverwinter_nights_wyvern_crown_of_cormyr"
+          }
+        ]
+      }
+    },
+    {
+      "name": "無限のダンジョン",
+      "uuid": "f74a37d4-5988-4360-b7f5-84148915c2f0",
+      "versions": [
+        {
+          "version": "1.0",
+          "created_at": 1136073600,
+          "identifier": "Neverwinter Nights - Infinite Dungeons"
+        }
+      ],
+      "header_image": "assets/id/id_h.jpg",
+      "description": "あなたはウォーターディープを訪れ、フォーゴトン・レルムで最も有名なダンジョンであるアンダーマウンテンを探索する旅に出た。伝説によれば、そこには勝ち取るべき宝があり、解くべきパズルがあり、あなたをより深くへ導く謎がある……しかし、伝説はそれがどれほど深いのかを、決して教えてくれなかった。\n\n無限のダンジョンは、あらゆるレベルのキャラクターのために、ランダムに生成された冒険を提供する。友人とともに遊ぶか、敵と競い合え。勇気があるなら、一人で遊んでもいい。結局のところ、すべては一つの問いに帰着する。あなたには、それだけの勇気があるか？\n\n設計:\n  Peter Thomas\n  Jason 'Elidrin' Lowry\n  Grant Mackay\n  Dan Whiteside\n  Cori May\n  Jonathan Epp\n開発: BioWare Corporation\n\n開始レベル: 1～40\nプレイヤー: 任意\nこの冒険は任意のキャラクターレベル（1～40、推奨5～30）に調整される\n『無限のダンジョン』に同梱された6人の事前生成キャラクターは、レベル5/10/20/30/40の版のいずれも自由に使える\n言語:\n\n冒険はそれぞれ、あなたの職業、キャラクターレベル、好みに合わせて、ランダムに生成された複数階層のダンジョンの作成から始まる。フォーゴトン・レルムで最大のダンジョン、アンダーマウンテンのうねる迷宮を探索せよ。\n\n特徴:\n- 叙事詩的なレベル: 無限のダンジョンは、レベル1の初心者からレベル40の神のような存在まで、NWNキャラクターの全範囲を支える。\n- シングルプレイ: 一人で冒険し、雇われ人を集め、ハイスコアの更新を目指す。\n- 協力マルチプレイ: パーティで冒険し、宝を分け合い、あらゆる戦いに技を尽くす。\n- 競争マルチプレイ: 遠慮なく、ダンジョンの心臓部へ、あるいはハイスコアを奪い取るため、仲間の冒険者と競争する！\n- 新しいクリーチャー: 7体の刺激的な最終ボスに対して実力を試せ。それぞれ、才能ある DLA の mod チームによって生き生きと描かれている。\n- 新しい音楽: あなたの戦いは、コミュニティの名匠作曲家David Johnによる、もう一つの素晴らしい楽曲に伴われて展開する。\n- 共同開発: プロのBioWareデザイナーと、ランダム・ダンジョン・ジェネレーターの作者であるコミュニティのメンバー、Jason 'Elidrin' Lowryとの独自のパートナーシップによって設計・実装された。\n- ゲームプレイの時間: これは非常に大きく、どう分類すればいいのかさえ分からない。主要なクエストは20時間以上にわたって展開する。ダンジョンを終えると、あなたは……自分自身を操る力を与えられる。",
+      "screenshots": [
+        "assets/id/ss_55bff35f27b280ed220452f3fa9fd69a2afaaf73.1920x1080.jpg",
+        "assets/id/ss_6b27e4691538525c19a518ac6f3103bccbcea2b4.1920x1080.jpg",
+        "assets/id/ss_b1394fe0fd71c9ef7167e0c5c695e417a7b93888.1920x1080.jpg",
+        "assets/id/ss_cd8b88e89915f6afafc3284b58abbafd50821285.1920x1080.jpg",
+        "assets/id/ss_ec3f6793b8268a8323f66b147cba4167a2265446.1920x1080.jpg",
+        "assets/id/ss_f9b613166f964de9d6c5d7e68ad29e71232eab06.1920x1080.jpg"
+      ],
+      "author": "BioWare",
+      "purchase": {
+        "links": [
+          {
+            "image": "assets/stores/beamdog_wide.png",
+            "url": "https://store.beamdog.com/products/neverwinter-nights-infinite-dungeons"
+          },
+          {
+            "image": "assets/stores/steam_wide.png",
+            "url": "https://store.steampowered.com/app/737000"
+          },
+          {
+            "image": "assets/stores/gog_wide.png",
+            "url": "https://www.gog.com/game/neverwinter_nights_infinite_dungeons"
+          }
+        ]
+      },
+      "multiplayer": true
+    }
+  ]
+}

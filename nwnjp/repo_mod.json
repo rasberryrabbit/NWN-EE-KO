@@ -1,0 +1,132 @@
+{
+  "format_version": 1,
+  "name": "追加コンテンツ",
+  "header_image": "assets/aribeth_header.jpg",
+  "contact": "Beamdog Support",
+  "created_at": 1612190426,
+  "description": "その他のモジュール。",
+  "campaigns": [],
+  "modules": [
+    {
+      "name": "キングメーカー",
+      "uuid": "c6ed3ce4-8cd2-4e24-9392-4e25c7fa3815",
+      "versions": [
+        {
+          "version": "1.0",
+          "created_at": 1136073600,
+          "identifier": "Kingmaker"
+        }
+      ],
+      "header_image": "assets/km/km_h.jpg",
+      "description": "臆病なワーラット、傷だらけのニンフ、追放されたラクシャーサ、短気なアザーと共にいるあなたは、ただ一人の普通の存在に見える……だが、本当にそうだろうか？\n\n別の筋書きや非線形の物語を通して、キングメーカーの世界を何度でも探索できる、非常に再プレイしがいのある冒険だ。\n\n制作:\n  Dan Whiteside\n  Cori May\n開発: BioWare Corporation\n\n開始レベル: 1\nキャラクターはこのレベルに自動的に設定される。\nプレイヤー数: 1人（シングルプレイのみ）\n言語:\n\n\n戦火に荒れたシアンの砦の城壁の外で、宿敵と対峙する旅に出よ。その旅はあなたの忠誠を試し、生と死の境界そのものを問い直させることになる。戦乱の砦には邪悪が潜んでおり、それを暴き出すのはあなたの役目だ。真実を知るには、玉座を勝ち取らねばならない。\n\n特徴:\n- 個性の異なる従者、状況に応じた割り込み、ロマンスの可能性がある対話型の従者\n- BioWareの作家とデザイナーが専属で書き、開発した\n- 新たに500行以上のプロの声優による音声\n- コミュニティのメンバーDavid Johnに依頼した新しい音楽\n- 5～8時間のゲームプレイ\n- シングルプレイヤー向けの体験として開発",
+      "screenshots": [],
+      "author": "BioWare"
+    },
+    {
+      "name": "シャドウガード",
+      "uuid": "6b7e2061-1529-4012-9a1c-8606fb7008ec",
+      "versions": [
+        {
+          "version": "1.0",
+          "created_at": 1136073600,
+          "identifier": "ShadowGuard"
+        }
+      ],
+      "header_image": "assets/sg/sg_h.jpg",
+      "description": "「振り返ってみれば、すべてはあの運命の日に始まったのだと分かる。卒業式を行うため帝国学院に呼び出された日だ……」あなたはシャラカン帝国の係争中の北の国境沿いにある帝国都市ガーラクの執政官、オカリスの子だ。\n\nあなたが帝国学院で見せた驚くべき働きは、シャドウガードの注目を集めた。シャドウガードとは、失敗を知らない秘密主義の帝国の精鋭工作員の集団だ。あなたの安楽の覆いはやがて引き裂かれ、これから何が待ち受けるのか、その謎を解くことになる。\n\n設計:\n  Ben 'Altaris' McJunkin\n  Rob Bartel\n  Keith Hayward\n開発: BioWare Corporation\n\n開始レベル: 3\nキャラクターはこのレベルに自動的に設定される\nプレイヤー数: 1人（シングルプレイのみ）\n\n特徴:\n- 大成功を収めた「ローン・ウルフ」シリーズのネヴァーウィンター・モジュールを開発したコミュニティのメンバー、Ben 'Altaris' McJunkinが新たに作った、まったく新しいモジュールとゲーム世界\n- BioWareのRob BartelとKeith Haywardとのモジュールの共同制作\n- コミュニティのメンバーDavid Johnに依頼した新しい音楽\n- 食料の数に基づく新しい休息システム\n- 2～3時間のゲームプレイ\n- シングルプレイヤー向けの体験として開発\n- 開始レベル: 3。キャラクターはこのレベルに自動的に設定される。",
+      "screenshots": [],
+      "author": "BioWare"
+    },
+    {
+      "name": "ウィッチズ・ウェイク",
+      "uuid": "58f4ae9a-b26a-4dcd-a794-9014d9b2b435",
+      "versions": [
+        {
+          "version": "1.0",
+          "created_at": 1136073600,
+          "identifier": "Witch's Wake"
+        }
+      ],
+      "header_image": "assets/ww/ww_h.jpg",
+      "description": "戦いの叫びが冷たい夜気の中に鳴り響く。あなたは自分の血の池で目を覚まし、王子の最期の言葉を聞く。あなたは王へ重要な伝言を届けねばならない。闇があなたを飲み込む……家へ帰る道をどう思い出せばいいのか、それさえ分かれば。\n\nこのモジュールは、狭い山道の南にあるバロウ・ドワーフの村、ブロガンズ・アームまであなたを導く。ただし気をつけよ、スティジアの炎は、地表のすぐ下にも潜んでいる。\n\n設計:\n  Rob Bartel\n開発: BioWare Corporation\n\n開始レベル: 1\nキャラクターはこのレベルに自動的に設定される\nプレイヤー数: 1～6人（シングルプレイ、またはマルチプレイの協力）\n言語:\n\n\n荒れ狂う戦場で目を覚ますと、王子の最期の言葉が聞こえる。「王に伝えよ、彼女は死んだと。」その七つの運命の言葉が、滅びゆく世界の端から、その中心へとあなたを押し出す旅の始まりとなる。\n\n問いは尽きず、答えはほとんどない。あなたの王は誰で、どこでその人を見つけられるのか？ 王子の言う「彼女」は何者なのか？ 今は凍てついた亡骸となって戦場に横たわる、あなたと同じ軍服を着た男女は誰だったのか？ 何より、あなたは何者で、なぜ一人だけ生き残ったのか？\n\n特徴:\n- ウィッチズ・ウェイク神話に固有の、多彩な亜種族\n- コミュニティのメンバーDavid Johnに依頼した新しい音楽\n- 二つの拡張パックの最新の内容を取り入れて更新\n- 改良されたサブシステム、ゲームプレイの内容、一部の副筋の微妙な変更\n- 物語性の高いウィッチズ・ウェイクの物語を反映する独自の仕組みを用いた、大規模な声の吹き替え\n- 2～3時間のゲームプレイ\n- シングルプレイヤーとマルチプレイヤーの両方の体験向けに開発",
+      "screenshots": [],
+      "author": "BioWare",
+      "multiplayer": true
+    },
+    {
+      "name": "チャンピオンの闘技会",
+      "description": 0,
+      "header_image": "assets/aribeth_header.jpg",
+      "versions": [
+        {
+          "version": "0.492",
+          "identifier": "Contest Of Champions 0492",
+          "created_at": 1612190426
+        }
+      ],
+      "uuid": "74edf8b5-45a6-481f-9caf-276f7ee7da83",
+      "author": "BioWare",
+      "multiplayer": true
+    },
+    {
+      "name": "ダーク・レンジャーの財宝",
+      "description": 0,
+      "header_image": "assets/aribeth_header.jpg",
+      "versions": [
+        {
+          "version": "1.0",
+          "identifier": "The Dark Ranger's Treasure",
+          "created_at": 1612190426
+        }
+      ],
+      "uuid": "766003b1-844c-4512-8308-59f4b585c8df",
+      "author": "BioWare",
+      "multiplayer": true
+    },
+    {
+      "name": "エレモアの風",
+      "description": 0,
+      "header_image": "assets/aribeth_header.jpg",
+      "versions": [
+        {
+          "version": "1.0",
+          "identifier": "The Winds of Eremor",
+          "created_at": 1612190426
+        }
+      ],
+      "uuid": "a224f7e8-daf2-42fe-9f59-9a39d4ae4687",
+      "author": "BioWare",
+      "multiplayer": true
+    },
+    {
+      "name": "跡継ぎは人間",
+      "description": 0,
+      "header_image": "assets/aribeth_header.jpg",
+      "versions": [
+        {
+          "version": "1.0",
+          "identifier": "To Heir is Human",
+          "created_at": 1612190426
+        }
+      ],
+      "uuid": "18df1c8f-a33f-48db-9c04-394ef08890a8",
+      "author": "BioWare",
+      "multiplayer": true
+    },
+    {
+      "name": "ネヴァーウィンター・チェス",
+      "description": "ネヴァーウィンター・チェス\nリリース v1.2\n\n2人用。\nまたは、自分自身と対戦したい場合は1人用。\n\n遊び方:\nゲームを始めるか参加するには、ゲームマスターと話してください。離脱または終了するには、ゲームマスターと話してください。\nゲームが始まったら、プレイヤーは動かしたい駒と話すことで駒を動かします。その駒に可能な手が、対話で示されます。\n\nJonathan Epp\n\nリリース履歴\n=============\nv1.2:\n- チェックメイトの判定スクリプトの誤りを修正。特定の状況で、ゲームが誤ってチェックメイト状態だと判断することがあった。この問題の優れた例を示してくれたKellas Reevesに感謝。\n\nv1.1:\n- ポーンの昇格の問題を修正\n- キングを相手のキングの横へ動かせてしまう箇所を修正\n- 王手を通過したり、王手を受けた状態からはキャスリングできなくなった\n- キングまたはルークと話すことでキャスリングできるようになった\n- すべてのGetObjectByTagコマンドをGetNearestObjectByTagへ変更し、同じモジュール内に複数の盤を置けるように\n- 盤の向きは中央のウェイポイントの向きを考慮するようになり、盤を回転させられるように。自分のマップにチェスを置きたい場合は、ツールセットでウェイポイントを回転させて盤の向きを設定できる。\n\nv1.01:\n- アン・パッサンの移動の問題を修正\n- ポーン昇格後の王手とチェックメイトの判定を追加\n\nv1.0:\n- 初版リリース\n\n\nバグ報告、コメント、提案をくれたすべての人に感謝！",
+      "header_image": "assets/aribeth_header.jpg",
+      "versions": [
+        {
+          "version": "1.2",
+          "identifier": "Neverwinter Chess",
+          "created_at": 1625649030
+        }
+      ],
+      "uuid": "87a52b5c-80fa-42d0-9b26-6a22081697d4",
+      "author": "BioWare",
+      "multiplayer": true
+    }
+  ]
+}

@@ -1,0 +1,629 @@
+EmptySlot	빈 슬롯
+The Prelude	탄식의 죽음 서장
+Chapter One	탄식의 죽음 제1장
+Chapter One Finale	탄식의 죽음 제1장 엔딩
+Chapter Two	탄식의 죽음 제2장
+Luskan and Host Tower	탄식의 죽음 제2장 엔딩
+Chapter Three	탄식의 죽음 제3장
+Chapter Four	탄식의 죽음 제4장
+XP1-Chapter 1	안드렌타이드의 그림자 제1장
+XP1-Interlude	안드렌타이드의 그림자 막간
+XP1-Chapter 2	안드렌타이드의 그림자 제2장
+Chapter 1	언더다크의 무리 제1장
+Chapter 2	언더다크의 무리 제2장
+Chapter 3	언더다크의 무리 제3장
+Daggerford	대거포드의 어둠
+Neverwinter Nights - Pirates of the Sword Coast	소드 코스트의 해적
+Neverwinter Nights - Kingmaker	킹메이커
+Neverwinter Nights: ShadowGuard	섀도우가드
+Neverwinter Nights - Witch's Wake	위치즈 웨이크
+Contest of Champions	챔피언의 투기 대회
+The Dark Ranger's Treasure	다크 레인저의 보물
+The Winds of Eremor	엘레모아의 바람
+To Heir is Human	후계자는 인간
+Neverwinter Chess	네버윈터 체스
+News	알림
+Dark Dreams of Furiae	프리아에의 어두운 꿈
+Doom of Icewind Dale	아이스윈드 데일의 파멸
+Neverwinter Nights - Infinite Dungeons	무한의 던전
+Neverwinter Nights - Tyrants of the Moonsea	문시의 폭군들
+Neverwinter Nights - Wyvern Crown of Cormyr	코미어의 와이번 왕관
+2da Engine Cache Size	본체 2DA 캐시 크기
+2da User Cache Size	추가 2DA 캐시 크기
+3d Bias	3D 사운드 편향
+Accept Relayed Connections	중계 연결 허용
+Address	스크립트 디버거 주소
+All	모든 채팅 기록
+All Types Can Cast Dynamic	모든 유형의 움직이는 그림자 생성
+Allow Player Pausing	플레이어 일시 정지 허용
+Always Reset	조우(Encounter)를 항상 초기 상태로 되돌림
+Always Roll Max Hitpoints On Levelup	레벨 업 시 HP를 항상 최대로 설정
+Anisotropic Filtering Mode	비등방성 필터링
+Anti Aliasing Mode	안티앨리어싱
+Auto Pause On Focus Loss	창이 뒤로 밀려나면 일시 정지
+Autosave	자동 저장
+Autosave Interval	자동 저장 간격
+Background Target Fps	뒤에 있을 때의 목표 FPS
+Backup Server Characters	서버 캐릭터 백업
+Bias	3D 사운드 편향
+By Player Name	플레이어 이름별로 분류
+Camera Dialog Zoom	대화 시 카메라를 가까이 당김
+Camera Edge Turning	화면 가장자리에서 카메라 회전
+Camera Limits Max Dist	카메라 최대 거리
+Camera Limits Max Pitch	카메라 최대 각도
+Camera Limits Min Dist	카메라 최소 거리
+Camera Limits Min Pitch	카메라 최소 각도
+Camera Mode	카메라 모드
+Camera Turn Speed Multiplier	카메라 회전 속도 배율
+Camera Zoom Speed Multiplier	카메라 줌 속도 배율
+Campaigndb Storage Compression	캠페인 데이터베이스 압축
+Can Click Self While Walking	이동 중 자신을 클릭할 수 있음
+Character Generation Show Pregenerated	준비된 캐릭터 표시
+Chargen Sort Classes	캐릭터 생성 시 클래스 정렬
+Chat All	모든 채팅 기록
+Chat Emotes	채팅 감정 표현 기록
+Chat Swear Filter	비속어 가리기
+Chat Text	채팅 문장 기록
+Class Abilities Always Show As Subradial	클래스 능력을 항상 하위 메뉴에 표시
+Client Identity Name	플레이어 이름
+Clients Required To Disable	절전 모드 해제에 필요한 연결 수
+Codepage	언어 문자 코드
+Color Dangerous	주문 범위 표시 색상: 위험
+Color Door	강조 표시 색상: 문
+Color Edge Threshold	툰 색상 윤곽선 임계값
+Color Enemy	강조 표시 색상: 적
+Color Friend	강조 표시 색상: 아군
+Color Friendly	함정 색상: 아군
+Color Harmful	주문 범위 표시 색상: 유해
+Color Helpful	주문 범위 표시 색상: 유익
+Color Hostile	함정 색상: 적군
+Color Item	강조 표시 색상: 아이템
+Color Neutral	강조 표시 색상: 중립
+Color Other	주문 범위 표시 색상: 기타
+Color Placeable	강조 표시 색상: 설치물
+Color Self	강조 색상: 자신
+Color Trigger	강조 색상: 트리거
+Combat Max Ability Bonus	능력치 보너스 상한
+Combat Max Ability Penalty	능력치 페널티 상한
+Combat Max Attack Bonus	공격 보너스 상한
+Combat Max Damage Bonus	피해 보너스 상한
+Combat Max Saving Throw Bonus	내성 굴림(Saving Throw) 보너스 상한
+Combat Max Skill Bonus	기술 보너스 상한
+Combat Sticky Modes	전투 모드 유지
+Compression	캠페인 데이터베이스 압축
+Confirm Self Cast Feats	자신에게 특수 기술 사용 시 확인
+Confirm Self Cast Items	자신에게 아이템 사용 시 확인
+Confirm Self Cast Spells	자신에게 주문 시전 시 확인
+Creature Deaths	크리처 사망 기록
+Creature Environment Mapping	크리처 환경 매핑
+Creature Wind Mode	크리처의 바람에 의한 흔들림
+Creatures Mode	크리처 그림자
+Cutoff Range Multiplier	빛이 닿는 범위 배율
+Dangerous	주문 범위 표시 색상: 위험
+Deadzone	피사계 심도에서 흐려지지 않는 범위
+Debug Mode Sends To Players	디버그 기록을 플레이어에게도 전송
+Debug Panel Visible	디버그 패널 표시
+Debugger	스크립트 디버거
+Debugger Address	스크립트 디버거 주소
+Debugger Port	스크립트 디버거 포트
+Depth Edge Threshold	툰 깊이 윤곽선 임계값
+Dialog Zoom	대화 시 카메라를 가까이 당김
+Difficulty	난이도
+Disables Camera Collisions	벽 투과 중 카메라가 벽에 부딪히지 않음
+Disallow Shouting	외치기 금지
+Display Loadscreen Hints In Chatlog	로딩 화면 팁을 채팅창에 표시
+Dm Password	DM 비밀번호
+Dof	피사계 심도
+Dof Amount	피사계 심도 강도
+Dof Deadzone	피사계 심도에서 흐려지지 않는 범위
+Dof Focus Type	피사계 심도 초점 맞추는 방식
+Dof Never Blur Pc	내 캐릭터는 흐리게 표시하지 않음
+Dof Vignette	비네팅(주변부 어두워짐)
+Door	강조 표시 색상: 문
+Edge Hardness	툰 윤곽선 강도
+Edge Turning	화면 가장자리에서 카메라 회전
+Effects Creature Environment Mapping	크리처 환경 매핑
+Effects High Quality	고품질 효과
+Effects Volume	효과음 볼륨
+Emotes	채팅 감정 표현 기록
+Encounters Always Reset	조우(Encounter)를 항상 초기 상태로 되돌림
+Enemy	강조 표시 색상: 적
+Enforce Legal Characters	)정식 캐릭터로 제한
+Enhanced	고급 조명
+Environment	지형 그림자
+Experimental Generate Plt With Shaders	셰이더를 이용한 PLT 생성 (실험적)
+Experimental Gl Finish Before Fbo	FBO ...전에 렌더링 완료 대기 (실험적)
+Experimental Orphan Buffers Before Write	쓰기 작업 전 버퍼 재생성 (실험적 기능)
+Experimental Render Cloaks	망토 표시(실험적)
+Experimental Render Grass Sorted	풀(grass)을 재배열하여 그리기 (실험적)
+Facelifts Mode	외관 개선 (페이스리프트)
+Fbo Dof	피사계 심도
+Fbo Dof Amount	피사계 심도 강도
+Fbo Dof Deadzone	피사계 심도에서 흐려지지 않는 범위
+Fbo Dof Focus Type	피사계 심도 초점 맞추는 방식
+Fbo Dof Never Blur Pc	내 캐릭터는 흐리게 표시하지 않음
+Fbo Dof Vignette	비네팅(주변부 어두워짐)
+Fbo Hdr Bloom	HDR 블룸
+Fbo High Contrast	고대비
+Fbo High Contrast Intensity	고대비 강도
+Fbo High Contrast Midpoint	고대비 중간점
+Fbo Run Shader Even With No Effects	효과가 없어도 셰이더 적용
+Fbo Sharpen	선명도(샤프닝)
+Fbo Ssao	SSAO(환경광 차폐)
+Fbo Toon	툰 표현
+Fbo Toon Color Edge Threshold	툰 색상 윤곽선 임계값
+Fbo Toon Depth Edge Threshold	툰 깊이 윤곽선 임계값
+Fbo Toon Edge Hardness	툰 윤곽선 강도
+Fbo Vibrance	채도 강조
+Fbo Vibrance Amount	채도 강조 강도
+Floating Text Feedback	플로팅 텍스트 표시
+Floating Text Feedback Damage Totals Color	플로팅 총 피해량 색상
+Floating Text Feedback Damage Totals Only	플로팅 피해량을 총합으로만 표시
+Focus Type	피사계 심도 초점 맞추는 방식
+Foreground Target Fps	앞에 있을 때의 목표 FPS
+Framelimiter	프레임 레이트 제한
+Framelimiter Background Target Fps	뒤에 있을 때의 목표 FPS
+Framelimiter Foreground Target Fps	앞에 있을 때의 목표 FPS
+Framelimiter Non Interactive Target Fps	조작 불가능한 화면의 목표 FPS
+Friend	강조 표시 색상: 아군
+Friendly	함정 색상: 아군
+Game Auto Pause On Focus Loss	창이 뒤로 밀려나면 일시 정지
+Game Character Generation Show Pregenerated	준비된 캐릭터 표시
+Game Gore	유혈 표현
+Game Language Codepage	언어 문자 코드
+Game Language Override	언어 설정 덮어쓰기
+Game Log Chat All	모든 채팅 기록
+Game Log Chat Emotes	채팅 감정 표현 기록
+Game Log Chat Text	채팅 문장 기록
+Game Log Resman Lookup Failures	리소스 로드 실패 기록
+Game Obj Update Interval	객체 업데이트 간격
+Game Obj Update Interval Loading	로딩 중인 객체의 업데이트 간격
+Game Object Cache Size	객체 캐시 크기
+Gamma	감마
+General Shader Quality	셰이더 품질
+Generate Plt With Shaders	셰이더를 이용한 PLT 생성 (실험적)
+Gl Finish Before Fbo	FBO ...전에 렌더링 완료 대기 (실험적)
+Glow	강조 표시의 광채
+Gore	유혈 표현
+Graphics Creature Wind Mode	크리처의 바람에 의한 흔들림
+Graphics Effects Creature Environment Mapping	크리처 환경 매핑
+Graphics Effects High Quality	고품질 효과
+Graphics Experimental Generate Plt With Shaders	셰이더를 이용한 PLT 생성 (실험적)
+Graphics Experimental Gl Finish Before Fbo	FBO ...전에 렌더링 완료 대기 (실험적)
+Graphics Experimental Orphan Buffers Before Write	쓰기 작업 전 버퍼 재생성 (실험적 기능)
+Graphics Experimental Render Cloaks	망토 표시(실험적)
+Graphics Experimental Render Grass Sorted	풀(grass)을 재배열하여 그리기 (실험적)
+Graphics Facelifts Mode	외관 개선 (페이스리프트)
+Graphics Fbo Dof	피사계 심도
+Graphics Fbo Dof Amount	피사계 심도 강도
+Graphics Fbo Dof Deadzone	피사계 심도에서 흐려지지 않는 범위
+Graphics Fbo Dof Focus Type	피사계 심도 초점 맞추는 방식
+Graphics Fbo Dof Never Blur Pc	내 캐릭터는 흐리게 표시하지 않음
+Graphics Fbo Dof Vignette	비네팅(주변부 어두워짐)
+Graphics Fbo Hdr Bloom	HDR 블룸
+Graphics Fbo High Contrast	고대비
+Graphics Fbo High Contrast Intensity	고대비 강도
+Graphics Fbo High Contrast Midpoint	고대비 중간점
+Graphics Fbo Run Shader Even With No Effects	효과가 없어도 셰이더 적용
+Graphics Fbo Sharpen	선명도(샤프닝)
+Graphics Fbo Ssao	SSAO(환경광 차폐)
+Graphics Fbo Toon	툰 표현
+Graphics Fbo Toon Color Edge Threshold	툰 색상 윤곽선 임계값
+Graphics Fbo Toon Depth Edge Threshold	툰 깊이 윤곽선 임계값
+Graphics Fbo Toon Edge Hardness	툰 윤곽선 강도
+Graphics Fbo Vibrance	채도 강조
+Graphics Fbo Vibrance Amount	채도 강조 강도
+Graphics Framelimiter	프레임 레이트 제한
+Graphics Framelimiter Background Target Fps	뒤에 있을 때의 목표 FPS
+Graphics Framelimiter Foreground Target Fps	앞에 있을 때의 목표 FPS
+Graphics Framelimiter Non Interactive Target Fps	조작 불가능한 화면의 목표 FPS
+Graphics Gamma	감마
+Graphics General Shader Quality	셰이더 품질
+Graphics Grass Mode	풀 표시
+Graphics Grass Render Distance	풀을 표시할 거리
+Graphics Hilite	강조 표시
+Graphics Hilite Color Door	강조 표시 색상: 문
+Graphics Hilite Color Enemy	강조 표시 색상: 적
+Graphics Hilite Color Friend	강조 표시 색상: 아군
+Graphics Hilite Color Item	강조 표시 색상: 아이템
+Graphics Hilite Color Neutral	강조 표시 색상: 중립
+Graphics Hilite Color Placeable	강조 표시 색상: 설치물
+Graphics Hilite Color Self	강조 색상: 자신
+Graphics Hilite Color Trigger	강조 색상: 트리거
+Graphics Hilite Glow	강조 표시의 광채
+Graphics Intro Splash	시작 시 로고
+Graphics Keyholing	벽 투과
+Graphics Keyholing Disables Camera Collisions	벽 투과 중 카메라가 벽에 부딪히지 않음
+Graphics Keyholing Max Diameter	벽 투과 최대 지름
+Graphics Keyholing Min Diameter	벽 투과 최소 지름
+Graphics Keyholing Min Z Offset	벽 투과 최소 높이
+Graphics Keyholing With Tooltip	툴팁 표시 중에도 벽 투과
+Graphics Lighting Cutoff Range Multiplier	빛이 닿는 범위 배율
+Graphics Lighting Enhanced	고급 조명
+Graphics Lighting Intensity At Range	범위 끝에서의 빛의 세기
+Graphics Lighting Max Intensity	빛의 최대 강도
+Graphics Lighting Max Lights	광원 최대 개수
+Graphics Lod	LOD (원거리 간소화)
+Graphics Lod Scale Factor	LOD 배율
+Graphics Movies	영상
+Graphics Movies Intro	오프닝 영상
+Graphics Second Story Tiles Mode	2 바닥 타일
+Graphics Shadows All Types Can Cast Dynamic	모든 유형의 움직이는 그림자 생성
+Graphics Shadows Creatures Mode	크리처 그림자
+Graphics Shadows Environment	지형 그림자
+Graphics Shadows Max Casting Lights	그림자를 생성하는 광원 최대 개수
+Graphics Skyboxes	빈 공간 그리기
+Graphics Spell Targeting Effect	주문 범위 표시
+Graphics Spell Targeting Effect Color Dangerous	주문 범위 표시 색상: 위험
+Graphics Spell Targeting Effect Color Harmful	주문 범위 표시 색상: 유해
+Graphics Spell Targeting Effect Color Helpful	주문 범위 표시 색상: 유익
+Graphics Spell Targeting Effect Color Other	주문 범위 표시 색상: 기타
+Graphics Stats	렌더링 통계
+Graphics Texture Animations	텍스처 애니메이션
+Graphics Tile Borders	타일 경계
+Graphics Trap Color Friendly	함정 색상: 아군
+Graphics Trap Color Hostile	함정 색상: 적군
+Graphics Video Anisotropic Filtering Mode	비등방성 필터링
+Graphics Video Anti Aliasing Mode	안티앨리어싱
+Graphics Video Vsync Mode	수직 동기화
+Graphics Water Shiny	물 반사
+Graphics Window Mode	창 모드 형식
+Grass Mode	풀 표시
+Grass Render Distance	풀을 표시할 거리
+Hardware Pointer	하드웨어 마우스 포인터
+Harmful	주문 범위 표시 색상: 유해
+Hdr Bloom	HDR 블룸
+Helpful	주문 범위 표시 색상: 유익
+Hide Hitpoints Gained On Levelup	레벨 업으로 증가한 HP 숨기기
+Hide Quick Chat Text In Chat Window	퀵 채팅 메시지를 채팅창에 표시하지 않음
+High Contrast	고대비
+High Contrast Intensity	고대비 강도
+High Contrast Midpoint	고대비 중간점
+High Quality	고품질
+Hilite	강조 표시
+Hilite Color Door	강조 표시 색상: 문
+Hilite Color Enemy	강조 표시 색상: 적
+Hilite Color Friend	강조 표시 색상: 아군
+Hilite Color Item	강조 표시 색상: 아이템
+Hilite Color Neutral	강조 표시 색상: 중립
+Hilite Color Placeable	강조 표시 색상: 설치물
+Hilite Color Self	강조 색상: 자신
+Hilite Color Trigger	강조 색상: 트리거
+Hilite Glow	강조 표시의 광채
+Hostile	함정 색상: 적군
+Identity Public	서버 공개
+Input Keyboard Shift Walk Mode Inverted	Shift 키를 이용한 걷기/달리기 동작 반전
+Input Keyboard Tooltip Doubletap Threshold	툴팁 더블 클릭 간격
+Input Mouse Hardware Pointer	하드웨어 마우스 포인터
+Instrumentation Tracy	Instrumentation Tracy
+Instrumentation Tracy Port	Tracy 포트
+Intensity	고대비 강도
+Intensity At Range	범위 끝에서의 빛의 세기
+Interval	간격
+Intro	오프닝 영상
+Intro Splash	시작 시 로고
+Invite Popup	파티 초대 알림창 표시
+Item	강조 표시 색상: 아이템
+Item Level Restrictions	아이템 레벨 제한
+Keyboard Shift Walk Mode Inverted	Shift 키를 이용한 걷기/달리기 동작 반전
+Keyboard Tooltip Doubletap Threshold	툴팁 더블 클릭 간격
+Keyholing	벽 투과
+Keyholing Disables Camera Collisions	벽 투과 중 카메라가 벽에 부딪히지 않음
+Keyholing Max Diameter	벽 투과 최대 지름
+Keyholing Min Diameter	벽 투과 최소 지름
+Keyholing Min Z Offset	벽 투과 최소 높이
+Keyholing With Tooltip	툴팁 표시 중에도 벽 투과
+Language Codepage	언어 문자 코드
+Language Override	언어 설정 덮어쓰기
+Large Font	큰 글자
+Lighting Cutoff Range Multiplier	빛이 닿는 범위 배율
+Lighting Enhanced	고급 조명
+Lighting Intensity At Range	범위 끝에서의 빛의 세기
+Lighting Max Intensity	빛의 최대 강도
+Lighting Max Lights	광원 최대 개수
+Limits Max Dist	카메라 최대 거리
+Limits Max Pitch	카메라 최대 각도
+Limits Min Dist	카메라 최소 거리
+Limits Min Pitch	카메라 최소 각도
+Lod	LOD (원거리 간소화)
+Lod Scale Factor	LOD 배율
+Log Chat All	모든 채팅 기록
+Log Chat Emotes	채팅 감정 표현 기록
+Log Chat Text	채팅 문장 기록
+Log Creature Deaths	크리처 사망 기록
+Log Debug Mode Sends To Players	디버그 기록을 플레이어에게도 전송
+Log Resman Lookup Failures	리소스 로드 실패 기록
+Log Rotation	기록 파일 전환
+Login Dm Password	DM 비밀번호
+Login Max Players	최대 플레이어 수
+Login Player Password	플레이어 비밀번호
+Lookup Failures	리소스 로드 실패 기록
+Max Ability Bonus	능력치 보너스 상한
+Max Ability Penalty	능력치 페널티 상한
+Max Attack Bonus	공격 보너스 상한
+Max Casting Lights	그림자를 생성하는 광원 최대 개수
+Max Character Level	캐릭터 최대 레벨
+Max Damage Bonus	피해 보너스 상한
+Max Diameter	벽 투과 최대 지름
+Max Dist	카메라 최대 거리
+Max Intensity	빛의 최대 강도
+Max Lights	광원 최대 개수
+Max Memory Usage	리소스 최대 메모리 사용량
+Max Mutex Wait Time	스레드 풀 최대 대기 시간
+Max Pitch	카메라 최대 각도
+Max Players	최대 플레이어 수
+Max Saving Throw Bonus	내성 굴림(Saving Throw) 보너스 상한
+Max Size	스레드 풀 최대 개수
+Max Skill Bonus	기술 보너스 상한
+Message Limit	메시지 상한
+Message Limit Loading	로딩 중인 메시지 상한
+Midpoint	고대비 중간점
+Min Character Level	캐릭터 최소 레벨
+Min Diameter	벽 투과 최소 지름
+Min Dist	카메라 최소 거리
+Min Pitch	카메라 최소 각도
+Min Z Offset	벽 투과 최소 높이
+Mouse Hardware Pointer	하드웨어 마우스 포인터
+Mouse Scale	마우스 커서 크기 변경
+Mouse Scale Value	마우스 커서 크기
+Mouseover Feedback	마우스 오버 시 표시
+Movies	영상
+Movies Intro	오프닝 영상
+Music Volume	음악 볼륨
+Natural Ones Fail Saving Throws	내성 굴림에서 1이 나오면 실패 처리
+Net Accept Relayed Connections	중계 연결 허용
+Net Port	포트
+Neutral	강조 표시 색상: 중립
+Never Blur Pc	내 캐릭터는 흐리게 표시하지 않음
+Non Interactive Target Fps	조작 불가능한 화면의 목표 FPS
+Nwscript Debugger	스크립트 디버거
+Nwscript Debugger Address	스크립트 디버거 주소
+Nwscript Debugger Port	스크립트 디버거 포트
+On Focus Loss	창이 뒤로 밀려나면 일시 정지
+One Party Only	파티는 하나만 허용
+Orphan Buffers Before Write	쓰기 작업 전 버퍼 재생성 (실험적 기능)
+Other	주문 범위 표시 색상: 기타
+Override	언어 설정 덮어쓰기
+Panel Visible	디버그 패널 표시
+Party Invite Popup	파티 초대 알림창 표시
+Placeable	강조 표시 색상: 설치물
+Player Party Control	플레이어 파티 관리
+Player Password	플레이어 비밀번호
+Power Saving Clients Required To Disable	절전 모드 해제에 필요한 연결 수
+Profile	SQLite 시간 측정
+Profile Threshold Msec	SQLite 시간 측정 임계값(밀리초)
+Public	서버 공개
+Pvp Mode	PvP 설정
+Radial Class Abilities Always Show As Subradial	클래스 능력을 항상 하위 메뉴에 표시
+Radial Spellcasting Always Show As Subradial	주문을 항상 하위 메뉴에 표시
+Render Cloaks	망토 표시(실험적)
+Render Distance	풀을 표시할 거리
+Render Grass Sorted	풀(grass)을 재배열하여 그리기 (실험적)
+Resman Lookup Failures	리소스 로드 실패 기록
+Resman Max Memory Usage	리소스 최대 메모리 사용량
+Restore Spell Uses On Login	로그인 시 주문 사용 횟수 초기화
+Rotation	기록 파일 전환
+Ruleset Always Roll Max Hitpoints On Levelup	레벨 업 시 HP를 항상 최대로 설정
+Ruleset Combat Max Ability Bonus	능력치 보너스 상한
+Ruleset Combat Max Ability Penalty	능력치 페널티 상한
+Ruleset Combat Max Attack Bonus	공격 보너스 상한
+Ruleset Combat Max Damage Bonus	피해 보너스 상한
+Ruleset Combat Max Saving Throw Bonus	내성 굴림(Saving Throw) 보너스 상한
+Ruleset Combat Max Skill Bonus	기술 보너스 상한
+Ruleset Combat Sticky Modes	전투 모드 유지
+Ruleset Difficulty	난이도
+Ruleset Encounters Always Reset	조우(Encounter)를 항상 초기 상태로 되돌림
+Ruleset Enforce Legal Characters	)정식 캐릭터로 제한
+Ruleset Hide Hitpoints Gained On Levelup	레벨 업으로 증가한 HP 숨기기
+Ruleset Item Level Restrictions	아이템 레벨 제한
+Ruleset Max Character Level	캐릭터 최대 레벨
+Ruleset Min Character Level	캐릭터 최소 레벨
+Ruleset Natural Ones Fail Saving Throws	내성 굴림에서 1이 나오면 실패 처리
+Ruleset Show Active Effects	적용 중인 효과 표시
+Ruleset Show Challenge Ratings	위협 수준 표시
+Ruleset Validate Spells	주문 확인
+Run Shader Even With No Effects	효과가 없어도 셰이더 적용
+Scale	마우스 커서 크기 변경
+Scale Factor	LOD 배율
+Scale Value	마우스 커서 크기
+Second Story Tiles Mode	2 바닥 타일
+Self	강조 색상: 자신
+Server Allow Player Pausing	플레이어 일시 정지 허용
+Server Autosave	자동 저장
+Server Autosave Interval	자동 저장 간격
+Server Disallow Shouting	외치기 금지
+Server Identity Name	서버 이름
+Server Identity Public	서버 공개
+Server Log Creature Deaths	크리처 사망 기록
+Server Log Debug Mode Sends To Players	디버그 기록을 플레이어에게도 전송
+Server Log Rotation	기록 파일 전환
+Server Login Dm Password	DM 비밀번호
+Server Login Max Players	최대 플레이어 수
+Server Login Player Password	플레이어 비밀번호
+Server Net Accept Relayed Connections	중계 연결 허용
+Server Net Port	포트
+Server One Party Only	파티는 하나만 허용
+Server Player Party Control	플레이어 파티 관리
+Server Pvp Mode	PvP 설정
+Server Restore Spell Uses On Login	로그인 시 주문 사용 횟수 초기화
+Server Show Dm Join Messages	DM 참가 알림
+Server Show Player Join Messages	플레이어 참가 알림
+Server Tweaks 2da Engine Cache Size	본체 2DA 캐시 크기
+Server Tweaks 2da User Cache Size	추가 2DA 캐시 크기
+Server Tweaks Game Obj Update Interval	객체 업데이트 간격
+Server Tweaks Game Obj Update Interval Loading	로딩 중인 객체의 업데이트 간격
+Server Tweaks Game Object Cache Size	객체 캐시 크기
+Server Tweaks Message Limit	메시지 상한
+Server Tweaks Message Limit Loading	로딩 중인 메시지 상한
+Server Tweaks Power Saving Clients Required To Disable	절전 모드 해제에 필요한 연결 수
+Server Tweaks Resman Max Memory Usage	리소스 최대 메모리 사용량
+Server Tweaks Threaded Timers Resolution	스레드 타이머 정밀도
+Server Tweaks Use Threaded Timers	스레드 타이머 사용
+Server Vault Backup Server Characters	서버 캐릭터 백업
+Server Vault By Player Name	플레이어 이름별로 분류
+Server Vault Mode	보관함 캐릭터
+Server Vault Sticky Player Names	플레이어 이름 고정
+Server Vault Suppress Base	기본 보관함 사용 안 함
+Shader Quality	셰이더 품질
+Shadows All Types Can Cast Dynamic	모든 유형의 움직이는 그림자 생성
+Shadows Creatures Mode	크리처 그림자
+Shadows Environment	지형 그림자
+Shadows Max Casting Lights	그림자를 생성하는 광원 최대 개수
+Sharpen	선명도(샤프닝)
+Shift Walk Mode Inverted	Shift 키를 이용한 걷기/달리기 동작 반전
+Shiny	물 반사
+Show Active Effects	적용 중인 효과 표시
+Show Challenge Ratings	위협 수준 표시
+Show Dm Join Messages	DM 참가 알림
+Show Player Join Messages	플레이어 참가 알림
+Show Pregenerated	준비된 캐릭터 표시
+Skyboxes	빈 공간 그리기
+Sort Classes	캐릭터 생성 시 클래스 정렬
+Sort Spells	주문서의 주문 정렬
+Sound 3d Bias	3D 사운드 편향
+Sound Effects Volume	효과음 볼륨
+Sound Music Volume	음악 볼륨
+Sound Streams Volume	스트림 음량
+Sound Voices Volume	음성 볼륨
+Spell Targeting Effect	주문 범위 표시
+Spell Targeting Effect Color Dangerous	주문 범위 표시 색상: 위험
+Spell Targeting Effect Color Harmful	주문 범위 표시 색상: 유해
+Spell Targeting Effect Color Helpful	주문 범위 표시 색상: 유익
+Spell Targeting Effect Color Other	주문 범위 표시 색상: 기타
+Spellbook Sort Spells	주문서의 주문 정렬
+Spellcasting Always Show As Subradial	주문을 항상 하위 메뉴에 표시
+Splash	시작 시 로고
+Sqlite3 Trace Profile	SQLite 시간 측정
+Sqlite3 Trace Profile Threshold Msec	SQLite 시간 측정 임계값(밀리초)
+Sqlite3 Trace Stmt	SQLite 문(statement) 기록
+Ssao	SSAO(환경광 차폐)
+Stats	렌더링 통계
+Sticky Modes	전투 모드 유지
+Sticky Player Names	플레이어 이름 고정
+Stmt	SQLite 문(statement) 기록
+Storage Compression	캠페인 데이터베이스 압축
+Streams Volume	스트림 음량
+Suppress Base	기본 보관함 사용 안 함
+Swear Filter	비속어 가리기
+Targeting Feedback Mode	대상 선택 표시
+Taskmanager Threadpool Max Mutex Wait Time	스레드 풀 최대 대기 시간
+Taskmanager Threadpool Max Size	스레드 풀 최대 개수
+Text	채팅 문장 기록
+Text Bubble Mode	말풍선 표시
+Texture Animations	텍스처 애니메이션
+Threaded Timers Resolution	스레드 타이머 정밀도
+Threadpool Max Mutex Wait Time	스레드 풀 최대 대기 시간
+Threadpool Max Size	스레드 풀 최대 개수
+Threshold Msec	SQLite 시간 측정 임계값(밀리초)
+Tile Borders	타일 경계
+Tooltip Delay	툴팁 표시까지 걸리는 시간
+Tooltip Doubletap Threshold	툴팁 더블 클릭 간격
+Toon	툰 표현
+Toon Color Edge Threshold	툰 색상 윤곽선 임계값
+Toon Depth Edge Threshold	툰 깊이 윤곽선 임계값
+Toon Edge Hardness	툰 윤곽선 강도
+Trace Profile	SQLite 시간 측정
+Trace Profile Threshold Msec	SQLite 시간 측정 임계값(밀리초)
+Trace Stmt	SQLite 문(statement) 기록
+Tracy	Tracy
+Tracy Port	Tracy 포트
+Trap Color Friendly	함정 색상: 아군
+Trap Color Hostile	함정 색상: 적군
+Trigger	강조 색상: 트리거
+Turn Speed Multiplier	카메라 회전 속도 배율
+Tweaks 2da Engine Cache Size	본체 2DA 캐시 크기
+Tweaks 2da User Cache Size	추가 2DA 캐시 크기
+Tweaks Game Obj Update Interval	객체 업데이트 간격
+Tweaks Game Obj Update Interval Loading	로딩 중인 객체의 업데이트 간격
+Tweaks Game Object Cache Size	객체 캐시 크기
+Tweaks Message Limit	메시지 상한
+Tweaks Message Limit Loading	로딩 중인 메시지 상한
+Tweaks Power Saving Clients Required To Disable	절전 모드 해제에 필요한 연결 수
+Tweaks Resman Max Memory Usage	리소스 최대 메모리 사용량
+Tweaks Threaded Timers Resolution	스레드 타이머 정밀도
+Tweaks Use Threaded Timers	스레드 타이머 사용
+Ui Can Click Self While Walking	이동 중 자신을 클릭할 수 있음
+Ui Chargen Sort Classes	캐릭터 생성 시 클래스 정렬
+Ui Chat Swear Filter	비속어 가리기
+Ui Confirm Self Cast Feats	자신에게 특수 기술 사용 시 확인
+Ui Confirm Self Cast Items	자신에게 아이템 사용 시 확인
+Ui Confirm Self Cast Spells	자신에게 주문 시전 시 확인
+Ui Display Loadscreen Hints In Chatlog	로딩 화면 팁을 채팅창에 표시
+Ui Floating Text Feedback	플로팅 텍스트 표시
+Ui Floating Text Feedback Damage Totals Color	플로팅 총 피해량 색상
+Ui Floating Text Feedback Damage Totals Only	플로팅 피해량을 총합으로만 표시
+Ui Hide Quick Chat Text In Chat Window	퀵 채팅 메시지를 채팅창에 표시하지 않음
+Ui Large Font	큰 글자
+Ui Mouse Scale	마우스 커서 크기 변경
+Ui Mouse Scale Value	마우스 커서 크기
+Ui Mouseover Feedback	마우스 오버 시 표시
+Ui Party Invite Popup	파티 초대 알림창 표시
+Ui Radial Class Abilities Always Show As Subradial	클래스 능력을 항상 하위 메뉴에 표시
+Ui Radial Spellcasting Always Show As Subradial	주문을 항상 하위 메뉴에 표시
+Ui Spellbook Sort Spells	주문서의 주문 정렬
+Ui Targeting Feedback Mode	대상 선택 표시
+Ui Text Bubble Mode	말풍선 표시
+Ui Tooltip Delay	툴팁 표시까지 걸리는 시간
+Ui Unconstrain Scale	표시 배율 제한 해제
+Unconstrain Scale	표시 배율 제한 해제
+Use Threaded Timers	스레드 타이머 사용
+Validate Spells	주문 확인
+Value	값
+Vault Backup Server Characters	서버 캐릭터 백업
+Vault By Player Name	플레이어 이름별로 분류
+Vault Mode	보관함 캐릭터
+Vault Sticky Player Names	플레이어 이름 고정
+Vault Suppress Base	기본 보관함 사용 안 함
+Vibrance	채도 강조
+Vibrance Amount	채도 강조 강도
+Video Anisotropic Filtering Mode	비등방성 필터링
+Video Anti Aliasing Mode	안티앨리어싱
+Video Vsync Mode	수직 동기화
+Vignette	비네팅(주변부 어두워짐)
+Visible	디버그 패널 표시
+Voices Volume	음성 볼륨
+Vsync Mode	수직 동기화
+Water Shiny	물 반사
+Window Mode	창 모드 형식
+With Tooltip	툴팁 표시 중에도 벽 투과
+Zoom Speed Multiplier	카메라 줌 속도 배율
+Mode	모드
+Name	이름
+Identity Name	이름
+Amount	강도
+Target Fps	목표 FPS
+Port	포트
+Volume	볼륨
+Always Show As Subradial	항상 하위 메뉴에 표시
+Enabled	활성화
+Game Log Debug Assert	디버그 기록: ASSERT
+Game Log Debug Network	디버그 기록: 통신
+Game Log Debug Scriptvm	디버그 기록: 스크립트
+Game Log Debug Nui	디버그 기록: NUI
+Log Debug Assert	디버그 기록: ASSERT
+Log Debug Network	디버그 기록: 통신
+Log Debug Scriptvm	디버그 기록: 스크립트
+Log Debug Nui	디버그 기록: NUI
+Debug Assert	디버그 기록: ASSERT
+Debug Network	디버그 기록: 통신
+Debug Scriptvm	디버그 기록: 스크립트
+Debug Nui	디버그 기록: NUI
+SQLite Tracing	SQLite 기록
+Tracy 0.10 (requires restart)	Tracy 0.10 (재시작 필요)
+Frame Limiter	프레임 레이트 제한
+Tweaks	세부 조정
+Sorting	정렬
+LOD	LOD (원거리 간소화)
+Mouse Cursor Scale Override	마우스 커서 크기 변경
+Performance	속도 우선
+Camera Pitch	카메라 각도
+Mouse	마우스
+Server	서버
+Value will not persist over restarts.	이 값은 재시작하면 원래대로 돌아갑니다.
+Storage	스토리지
+windowed	창
+borderless	테두리 없음
+exclusive	전체 화면
+adaptive	적응형
+off	끄기
+on	켜기

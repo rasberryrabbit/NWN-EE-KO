@@ -1,0 +1,921 @@
+# 無限のダンジョンの、台本が語を並べて作る文の型（DLL が読む。nwnjp\idtmpl.tsv に写す）
+# S 台本名           : この台本の中では、文字列を部品のうちは訳さず、SetCustomToken に渡す時だけ型で丸ごと訳す
+# T 英語の型 日本語  : S の台本の SetCustomToken の文（行ごと）に当てる。{名前} は差し込み。名前の末尾の数字を除いたものが語の種類
+# N 英語の型 日本語  : どの台本でも、文字列が丸ごとこの型なら訳す（迷宮の名前など）
+# W 種類 英語 日本語 : 差し込みの語の訳。{名前@形} は「種類@形」の訳を使う。{名前|中身} は訳の * を中身に置き換える
+# G 英語 日本語      : 種類のない差し込みに入った語の訳
+# W の英語・日本語の「_」は空の文字列
+# 種類のない差し込みは、台本の文字列の表（ncs.tsv）や N の型で訳し、なければそのまま。lv は「Level 2, Level 3」、lvs は「2, 3 and 4」の階の並び
+
+S	cac_id1_plotintr
+S	con_id1_plotact
+S	cac_id1_plotdtls
+S	con_id1_plot01
+S	cac_id1_plotmid
+S	con_id1_plotncom
+S	cac_id1_plotrwrd
+S	con_id1_plot02
+S	cac_id1_plotcmpt
+S	con_id1_plotcom
+S	cac_id1_hireintr
+S	con_id1_hire01
+S	cac_id1_hiredtls
+S	con_id1_hire02
+S	cac_id1_cast04
+S	con_id1_cast05
+S	cac_id1_sell01
+S	con_id1_sell02
+S	cac_id1_sell02
+S	con_id1_sell03
+S	cac_id1_jrnlqdtl
+S	cac_id1_jrnlqlst
+S	con_id1_jrnl07
+S	con_id1_jrnlqlo1
+S	con_id1_jrnlqlo2
+S	con_id1_jrnlqlo3
+S	con_id1_jrnlqlo4
+S	con_id1_jrnlqlo5
+S	con_id1_jrnlqlo6
+S	con_id1_jrnlqlo7
+S	con_id1_jrnlqlo8
+S	con_id1_jrnlqlo9
+S	con_id1_jrnlqloa
+S	con_id1_ent01
+
+# ---- 依頼の説明（plotdtls・plot01）
+T	{prep} {cre} {living} on {lv}. {ref} {want} for you to {kill} them and I will {reward} you for each one.	{prep|{lv}에 {cre}가 {living}}{ref}는 당신이 그것들을 {kill}하기를 {want}합니다. 한 마리당 {reward}를 드립니다.
+T	{ref} {want} for you to {kill} all enemies in certain areas on {lv}. When you reach a level, I'll update the areas you'll need in your dungeon journal.	{ref}는 당신이 {lv}의 특정 구역에 있는 모든 적을 처치하기를 원합니다. 해당 층에 도착하면, 목표 구역을 미궁 일지에 기록해 두십시오.
+T	{ref} {want} for you to {fetch} {item}. Some are found on creatures on {lv} and I will {reward} you for each one you {fetch2}.	{ref}는 당신이 {item}을 가져오기를 원합니다. {lv}에 있는 크리처들이 가지고 있을지도 모릅니다. 하나를 가져올 때마다 보상을 드립니다.
+T	{ref} {want} for you to {fetch} {item}. Some are found in containers on {lv} and I will {reward} you for each one you {fetch2}.	{ref}는 당신이 {item}을 가져오기를 원합니다. {lv}에 있는 보관함 안에 들어 있을지도 모릅니다. 하나를 가져올 때마다 보상을 드립니다.
+T	{ref} {want} for you to {explore} certain areas on {lv} and {see} {there} When you reach a level, I'll update the areas you'll need in your dungeon journal.	{ref}는 당신이 {lv}의 특정 구역을 탐험하고 그곳을 확인하기를 원합니다. 해당 층에 도착하면, 목표 구역을 미궁 일지에 기록해 두십시오.
+T	{ref} {adv} {want} for you to {speak} {art} {cre} named {name}. {name2} can be found on {lv}.	{ref}는 당신이 {name}이라는 이름의 {cre}와 대화하기를 원합니다. {name2}는 {lv}에 있습니다.
+T	{ref} {adv} {want} for you to {use} {art} {item} on {lv}. It is a very specific {item2}.	{ref}는 당신이 {lv}에 있는 {item}을 사용하기를 원합니다. 아주 특별한 {item2}거든요.
+
+# ---- 依頼の途中（plotmid・plotncom）
+T	{r} You haven't managed to {kill} any {cre} since we last spoke. {pay} {n} gold and experience for each one you {kill2}. Some are {living} on {lv}. 	{r}지난번 대화 이후로 아직 {cre}를 한 마리도 처치하지 않으셨군요. 한 마리 처치할 때마다 금화 {n}개와 경험치를 드립니다. {lv}에 아직 남아 있습니다.
+T	{r} You have managed to {kill} {k} {cre} since we last spoke. I will {reward} you with {n} gold and experience for each one. More are {living} on {lv}. 	{r}지난번 대화 이후로 {cre}를 {k}마리 처치해 주셨군요. 한 마리당 금화 {n}개와 경험치를 보상으로 드립니다. {lv}에는 아직 남아 있습니다.
+T	{r} You haven't managed to {kill} all the enemies in the areas I need on {lv}. When you reach those levels, your dungeon journal will list the areas I specify. I will {reward} you with {n} gold and experience when you do. {inc}	{r}{lv}에서 부탁한 구역의 적들을 아직 전부 처치하지는 않았군. 그 층에 도착하면 내가 지정한 구역이 미궁 일지에 기록될 거야. 임무를 완수하면 금화 {n}개와 경험치를 주지. {inc}
+T	{r} You haven't had time to {explore} all the areas I need on {lv}. When you reach those levels, your dungeon journal will list the areas I specify. I will {reward} you with {n} gold and experience when you do. {inc}	{r}{lv}에서 부탁한 구역을 아직 전부 탐험하지는 않았군. 그 층에 도착하면 내가 지정한 구역이 미궁 일지에 기록될 거야. 임무를 완수하면 금화 {n}개와 경험치를 주지. {inc}
+T	{r} You haven't managed to {fetch} any {item} since we last spoke. {pay} {n} gold and experience for each one you {fetch2} Some are on creatures {living} on {lv}.	{r}지난번에 이야기한 이후로 아직 {item}을 하나도 가져오지 않았군. 하나를 가져올 때마다 금화 {n}개와 경험치를 주지. {lv}에 있는 생명체가 가지고 있을 거야.
+T	{r} You haven't managed to {fetch} any {item} since we last spoke. {pay} {n} gold and experience for each one you {fetch2} Some are in containers on {lv}.	{r}지난번에 이야기한 이후로 아직 {item}을 하나도 가져오지 않았군. 하나를 가져올 때마다 금화 {n}개와 경험치를 주지. {lv}에 있는 보관함 안에 들어 있을 거야.
+T	{r} You have managed to {fetch} {k} {item} since we last spoke. I will {reward} you with {n} gold and experience for each one. More are on creatures {living} on {lv}.	{r}지난번에 이야기한 이후로 {item}을 {k}개 가져왔군. 하나당 금화 {n}개와 경험치를 주지. {lv}에 있는 생명체가 아직 가지고 있을 거야.
+T	{r} You have managed to {fetch} {k} {item} since we last spoke. I will {reward} you with {n} gold and experience for each one. More are in containers on {lv}.	{r}지난번에 이야기한 이후로 {item}을 {k}개 가져왔군. 하나당 금화 {n}개와 경험치를 주지. {lv}에 있는 보관함 안에 아직 남아 있을 거야.
+T	{r} You haven't had time to {speak} {name} yet, I see. I will {reward} you with {n} gold and experience when you do. {inc}	{r}아직 {name}와는 대화하지 않은 모양이군. 대화를 나누고 오면 금화 {n}개와 경험치를 주지. {inc}
+T	{r} You haven't had time to {use} the {item} yet, I see. I will {reward} you with {n} gold and experience when you do. {inc}	{r}아직 {item}을(를) {use@te}하지 않은 모양이군. 해주면 금화 {n}개와 경험치를 {reward@w} 주지. {inc}
+
+# ---- 報酬の話（plotrwrd・plot02）
+T	{pay} {n} gold and experience for each {cre} you {kill}. {conf}	{cre}을(를) 한 마리 {kill}할 때마다 {pay|금화 {n}개와 경험치}를 주겠네. {conf}
+T	When you {kill} all enemies in the areas I specify on {lv}, I will {reward} you with {n} gold and experience. {conf}	{lv} 수준의, 내가 지정하는 구역에 있는 적을 모두 {kill@te}해주면 금화 {n}개와 경험치를 {reward@w} 주지. {conf}
+T	{pay} {n} gold and experience for each {item} you {fetch}. {conf}	{item}을(를) 하나 {fetch}해 올 때마다 {pay|금화 {n}개와 경험치}를 주겠네. {conf}
+T	When you {explore} the areas I specify on {lv}, I will {reward} you with {n} gold and experience. {conf}	{lv} 수준의, 내가 지정하는 구역을 {explore@te}해주면 금화 {n}개와 경험치를 {reward@w} 주지. {conf}
+T	Once you have spoken to {name}, the {cre} will {reward} you with {n} gold and experience. {conf}	{name}와(과) 이야기를 나눠보게. 그 {cre}가 금화 {n}개와 경험치를 줄 걸세. {conf}
+T	Once you find the {item} and use it, you will receive {n} gold and experience to {reward} you. {conf}	{item}을(를) 찾아 사용하면 보상으로 금화 {n}개와 경험치를 얻을 수 있네. {conf}
+
+# ---- 依頼を果たしたとき（plotcmpt・plotcom）
+T	{c} As I said, here is {n} gold and experience. I must leave now.	{c}약속대로 금화 {n}개와 경험치일세. 슬슬 가봐야겠군.
+
+# ---- 雇われ冒険者（hireintr・hire01、hiredtls・hire02）
+T	{g} My name is {name}. I'm {hadv} and I have {been} here for {time}.	{g}나는 {name}라고 하네. {hadv}이지. 벌써 {time} 동안 이곳에 {been} 있었네.
+T	As {hadv}, I could be very {useful} you. So are you {hiring}? All I {ask} is {pct} percent of all {treas}.	{hadv}로서 당신에게 아주 {useful}한 존재가 될 수 있지. 어때, {hiring} 하겠나? 내 몫은 {treas}의 {pct}퍼센트면 충분하네.
+
+# ---- 呪文売り（cast04・cast05）
+T	{sp} Each spell costs me time and energy, so you must compensate me with {n} gold for each one. The spells will only last a limited duration. Which would you like me to cast?	{sp}주문을 외울 때마다 시간과 힘이 소모되니, 하나당 금화 {n}개를 받겠네. 주문의 효과는 제한된 시간 동안만 지속되지. 어떤 주문을 외울까?
+T	{sp} Each spell costs me time and energy, so you must compensate me with {n} gold for each one. Unfortunately, you don't seem to have enough gold.	{sp}주문을 외울 때마다 시간과 힘이 소모되므로, 하나당 금화 {n}개를 받겠습니다. 안타깝게도 금화가 부족하신 것 같군요.
+
+# ---- 怪物売り（sell01・sell02、sell02・sell03）
+T	{g} I sell {cre} for {n} gold each. {sa}	{g}{cre} 한 마리를 금화 {n}개에 팔고 있습니다. {sa}
+T	{g} Unfortunately, I have nothing left to sell.	{g}아쉽게도, 이제 더 이상 팔 물건이 남아있지 않네요.
+T	 I have {k} {cre} available for {n} gold each. You can afford {b}. {p}	{cre}가 {k}마리 있고, 한 마리당 금화 {n}개입니다. 당신은 {b}마리까지 살 수 있겠군요. {p}
+T	 I have {k} {cre} available for {n} gold each. {p}	{cre}가 {k}마리 있고, 한 마리당 금화 {n}개입니다. {p}
+T	 I have {k} {cre} available for {n} gold. You can afford {b}. {p}	{cre}가 {k}마리 있고, 금화 {n}개입니다. 당신은 {b}마리까지 살 수 있겠군요. {p}
+T	 I have {k} {cre} available for {n} gold. {p}	{cre}가 {k}마리 있고, 금화 {n}개입니다. {p}
+
+# ---- 迷宮の日誌のクエスト（jrnlqdtl・jrnlqlst・jrnl07・jrnlqlo*）
+T	This quest has been {st}.	이 퀘스트의 상태: {st}
+T	This quest is {st}.	이 퀘스트의 상태: {st}
+T	This quest was given by the {cre} named {name} on level {n}{acc}.	이 퀘스트는 {n}층에 있던 {name}이라는 {cre}에게서 받은 {acc}입니다.
+T	Kill {cre}.{st}	{cre}를 처치하십시오. {st}
+T	Clear areas on level{s} {lvs}.{st}	{lvs}층 구역의 적을 모두 소탕하십시오. {st}
+T	Explore areas on level{s} {lvs}.{st}	{lvs}층 구역을 탐색하십시오. {st}
+T	Find {item} on creatures.{st}	크리처가 가지고 있는 {item}을 찾는다.{st}
+T	Find {item} in containers.{st}	용기 안에 있는 {item}을 찾는다.{st}
+T	Find the {cre} named {name} on level {n}.{st}	{n}층에 있는 {name}이라는 {cre}를 찾는다.{st}
+T	Find the {item} on level {n}.{st}	{n}층에 있는 {item}을 찾는다.{st}
+T	Level {n} -{xy}	{n}층 -{xy}
+
+# ---- 名乗り（plotintr・plotact）。ほかの型より後に置く（雇われ冒険者の「My name is」と取り違えないように）
+T	{g} {i} {nm} {name}.	{g}{i}{nm|{name}}
+
+# ---- 迷宮の入口（ent01）
+T	Enter {dn}.	{dn}(으)로 들어간다.
+T	Enter {dn}	{dn}(으)로 들어간다
+
+# ---- 迷宮の名前（どこでも）
+N	The {dadj} {dsub} of {dobj}	{dobj}의 {dadj}{dsub}
+
+G	Failed	실패
+G	Completed	완료
+G	Active	진행 중
+G	 [Failed]	[실패]
+G	 [Complete]	[완료]
+G	 [Active]	[진행 중]
+G	Penguin	펭귄
+G	Penguins	펭귄
+
+# ---- 語
+W	ref	I	나
+W	ref	We	우리
+W	ref	Some guys I know	아는 사람들
+W	ref	My bosses	나의 고용주들
+W	ref	My friends	나의 친구들
+W	ref	My mates	나의 동료들
+W	ref	Our tribe	우리 부족
+W	ref	A friend of mine	나의 친구
+W	ref	My organization	나의 조직
+W	ref	My mate	나의 파트너
+W	ref	My love	나의 연인
+
+W	adv	desperately	어떻게든
+W	adv	badly	몹시
+W	adv	gravely	간절히
+W	adv	seriously	진지하게
+W	adv	critically	무슨 수를 써서라도
+W	adv	severely	강하게
+W	adv	frantically	필사적으로
+W	adv	intensely	강하게
+W	adv	quickly	조속히
+W	adv	drastically	크게
+W	adv	dreadfully	몹시
+W	adv	highly	진심으로
+W	adv	mightily	크게
+W	adv	unhappily	본의 아니게
+
+W	want	want	바라고 있다
+W	want	wants	바라고 있다
+W	want	would like	원하고 있다
+W	want	wish	원하고 있다
+W	want	wishes	원하고 있다
+W	want	desire	바라고 있다
+W	want	desires	바라고 있다
+W	want	crave	간절히 바라고 있다
+W	want	craves	간절히 바라고 있다
+W	want	yearn	애타게 기다리고 있다
+W	want	yearns	애타게 기다리고 있다
+W	want	need	구하고 있다
+W	want	needs	구하고 있다
+W	want	long	고대하고 있다
+W	want	longs	고대하고 있다
+W	want	covet	열망하고 있다
+W	want	covets	열망하고 있다
+W	want	require	구하고 있다
+W	want	requires	구하고 있다
+
+W	prep	There are	*。
+W	prep	We discovered	우리는 *를 발견했다。
+W	prep	I know there are	*라는 것을 알고 있다。
+W	prep	I have evidence of	*라는 증거를 확보하고 있다。
+W	prep	I'm pretty certain there's	*라는 것은 거의 확실하다。
+W	prep	I heard of	*라고 들었다。
+W	prep	It's horrible that there are	*라니, 끔찍하다。
+W	prep	There are bloody	재수 없게도, *。
+W	prep	We hate that there are	우리는 *가 끔찍할 정도로 싫다。
+W	prep	It bothers us that	우리는 *가 걱정스럽다。
+
+W	living	living	자리 잡고 살고 있다
+W	living	existing	있다
+W	living	active	배회하고 있다
+W	living	alive	살아남아 있다
+W	living	around	배회하고 있다
+W	living	developing	늘어나고 있다
+W	living	ongoing	눌러앉아 있다
+W	living	operating	활동하고 있다
+W	living	persisting	계속 눌러앉아 있다
+W	living	subsisting	목숨을 부지하고 있다
+
+W	fetch	fetch	가져오다
+W	fetch	go get	가져오다
+W	fetch	bring back	가지고 돌아오다
+W	fetch	hunt down	찾아내다
+W	fetch	get	손에 넣다
+W	fetch	track down	밝혀내다
+W	fetch	find	찾아내다
+W	fetch	retrieve	회수하다
+W	fetch	obtain	손에 넣다
+W	fetch	gather	모으다
+W	fetch	return	가지고 돌아오다
+W	fetch@te	fetch	가져와서
+W	fetch@te	go get	가져와서
+W	fetch@te	bring back	가져오다
+W	fetch@te	hunt down	찾아내서
+W	fetch@te	get	손에 넣다
+W	fetch@te	track down	밝혀내다
+W	fetch@te	find	찾아내다
+W	fetch@te	retrieve	회수하다
+W	fetch@te	obtain	손에 넣다
+W	fetch@te	gather	모으다
+W	fetch@te	return	가져오다
+
+W	kill	kill	죽이다
+W	kill	assassinate	암살하다
+W	kill	butcher	참살하다
+W	kill	dispatch	처리하다
+W	kill	eradicate	뿌리 뽑다
+W	kill	execute	처형하다
+W	kill	exterminate	구제하다
+W	kill	massacre	학살하다
+W	kill	murder	죽이다
+W	kill	obliterate	지워 없애다
+W	kill	slaughter	몰살하다
+W	kill	slay	베어 죽이다
+W	kill	annihilate	섬멸하다
+W	kill	extinguish	절멸시키다
+W	kill	stamp out	근절하다
+W	kill@te	kill	죽이다
+W	kill@te	assassinate	암살하다
+W	kill@te	butcher	참살하다
+W	kill@te	dispatch	처리하다
+W	kill@te	eradicate	뿌리 뽑다
+W	kill@te	execute	처형하다
+W	kill@te	exterminate	구제하다
+W	kill@te	massacre	학살하다
+W	kill@te	murder	죽이다
+W	kill@te	obliterate	지워 없애다
+W	kill@te	slaughter	몰살하다
+W	kill@te	slay	베어 죽이다
+W	kill@te	annihilate	섬멸하다
+W	kill@te	extinguish	절멸시키다
+W	kill@te	stamp out	근절하다
+
+W	explore	explore	탐색하다
+W	explore	investigate	조사하다
+W	explore	analyze	분석하다
+W	explore	delve into	파고들어 조사하다
+W	explore	examine	조사하다
+W	explore	go into	안으로 들어가다
+W	explore	inspect	살펴보다
+W	explore	look into	조사하다
+W	explore	probe	탐색하다
+W	explore	reconnoiter	정찰하다
+W	explore	research	철저히 조사하다
+W	explore	scout	정찰하다
+W	explore	search	수색하다
+W	explore	seek	찾아다니다
+W	explore	sift	구석구석 조사하다
+W	explore	survey	둘러보다
+W	explore	travel	여행하다
+W	explore	tour	순회하다
+W	explore	traverse	답파하다
+W	explore@ren	explore	탐색하고
+W	explore@ren	investigate	조사하고
+W	explore@ren	analyze	분석하고
+W	explore@ren	delve into	깊이 파고들어 조사하고
+W	explore@ren	examine	조사하고
+W	explore@ren	go into	안으로 들어가고
+W	explore@ren	inspect	살펴보고
+W	explore@ren	look into	조사하고
+W	explore@ren	probe	탐색하고
+W	explore@ren	reconnoiter	정찰하고
+W	explore@ren	research	샅샅이 조사하고
+W	explore@ren	scout	정찰하고
+W	explore@ren	search	수색하고
+W	explore@ren	seek	찾아다니고
+W	explore@ren	sift	구석구석 조사하고
+W	explore@ren	survey	둘러보고
+W	explore@ren	travel	여행하고
+W	explore@ren	tour	순회하고
+W	explore@ren	traverse	답파하고
+W	explore@te	explore	탐색해서
+W	explore@te	investigate	조사해서
+W	explore@te	analyze	분석해서
+W	explore@te	delve into	깊이 파고들어 조사해서
+W	explore@te	examine	조사하고
+W	explore@te	go into	안으로 들어가서
+W	explore@te	inspect	검분하고
+W	explore@te	look into	조사하고
+W	explore@te	probe	탐색하고
+W	explore@te	reconnoiter	정찰하고
+W	explore@te	research	샅샅이 조사하고
+W	explore@te	scout	정찰하고
+W	explore@te	search	수색하고
+W	explore@te	seek	찾아다니고
+W	explore@te	sift	구석구석 조사하고
+W	explore@te	survey	둘러보고
+W	explore@te	travel	여행하고
+W	explore@te	tour	순회하고
+W	explore@te	traverse	답파하고
+
+W	see	see	확인하다
+W	see	find	찾아내다
+W	see	discover	밝혀내다
+W	see	ascertain	확인하다
+W	see	detect	찾아내다
+W	see	determine	간파하다
+W	see	elicit	캐묻다
+W	see	espy	끝까지 지켜보다
+W	see	find out	철저히 조사하다
+W	see	identify	특정하다
+W	see	learn	알다
+W	see	observe	끝까지 지켜보다
+W	see	reveal	밝히다
+W	see	spot	찾아내다
+W	see	uncover	폭로하다
+W	see	unearth	파헤치다
+
+W	there	what is there.	그곳에 무엇이 있는지
+W	there	what there is.	그곳에 무엇이 있는지
+W	there	what it is like.	어떤 모습인지
+W	there	what you can find.	무엇을 발견할 수 있는지
+W	there	what is happening there.	그곳에서 무슨 일이 벌어지고 있는지
+W	there	what lives there.	그곳에 무엇이 살고 있는지
+W	there	what goes on there.	그곳에서 무슨 일이 벌어지고 있는지
+W	there	anything interesting.	뭔가 재미있는 것
+W	there	whether it is habitable.	살 수 있는지 없는지
+W	there	what inhabits the place.	그곳에 무엇이 자리 잡고 있는지
+W	there	if it is worth invading.	공격할 가치가 있는지 없는지
+
+W	reward	reward	포상을 주자
+W	reward	pay	돈을 지불하자
+W	reward	compensate	보상을 하자
+W	reward	remunerate	보수를 지불하자
+W	reward@w	reward	포상으로 주자
+W	reward@w	pay	지불하자
+W	reward@w	compensate	보상으로 주자
+W	reward@w	remunerate	보수로 지불하자
+
+W	speak	speak to	에게 말을 걸다
+W	speak	speak with	와 이야기를 나누다
+W	speak	talk to	에게 말을 걸다
+W	speak	converse with	와 말을 주고받다
+W	speak	approach	와 접촉하다
+W	speak	communicate with	와 연락을 취하다
+W	speak	parley with	와 담판을 짓다
+W	speak	commune with	와 마음을 통하게 하다
+W	speak	consult with	와 상담하다
+W	speak	interact with	와 접촉하다
+W	speak@te	speak to	에게 말을 걸고
+W	speak@te	speak with	와 이야기를 나누고
+W	speak@te	talk to	에게 말을 걸고
+W	speak@te	converse with	와 말을 주고받고
+W	speak@te	approach	와 접촉하고
+W	speak@te	communicate with	와 연락을 취하고
+W	speak@te	parley with	와 담판을 짓고
+W	speak@te	commune with	와 마음을 통하게 하고
+W	speak@te	consult with	와 상담하고
+W	speak@te	interact with	와 접촉하고
+
+W	use	use	사용하다
+W	use	make use of	이용하다
+W	use	handle	다루다
+W	use	manipulate	조작하다
+W	use	operate	움직이다
+W	use	utilize	활용하다
+W	use	work	움직이다
+W	use@te	use	사용하고
+W	use@te	make use of	이용하고
+W	use@te	handle	다루고
+W	use@te	manipulate	조작하고
+W	use@te	operate	움직여서
+W	use@te	utilize	활용해서
+W	use@te	work	움직여서
+
+W	art	a	_
+W	art	an	_
+
+W	acc	_	_
+W	acc	 who accompanied your group	(일행과 동행했던)
+W	acc	 who is accompanying your group	(일행과 동행 중)
+W	s	_	_
+W	s	s	_
+
+# 報酬の申し出（random_*.2da の PAYMENT）。* は「金貨 n 枚と経験点」
+W	pay	I would love to pay you	기꺼이 *를 지불하고 싶다
+W	pay	It would be an honor to offer you	*를 드릴 수 있다면 영광이겠다
+W	pay	I can afford to pay you	*라면 지불할 수 있다
+W	pay	For your efforts, you can have	수고비로 *를 받아주게
+W	pay	I'll give you	*를 주지
+W	pay	I think this is worth at least	적어도 * 정도의 가치는 있다고 생각한다
+W	pay	I am willing to part with	*를 넘겨줘도 괜찮다
+W	pay	Your time is worth a lot. Let's say	당신의 시간은 귀중하니까, *는 어떤가?
+W	pay	I wish I could pay even more, but I offer	더 주고 싶지만, *를 주겠다
+W	pay	I'd say this is worth about	* 정도의 가치는 있겠지
+W	pay	For your efforts, I think	수고비로는 *가 적당하겠군
+W	pay	I'll willingly give you	기꺼이 *를 주겠다
+W	pay	I think this is worth	이것은 * 정도의 가치가 있다고 생각한다
+W	pay	This is worth about	* 정도의 가치가 있다
+W	pay	I am able to pay	*라면 지불할 수 있다
+W	pay	For this job, let's say	이 일이라면, *는 어떤가?
+W	pay	The best I can offer you is	줄 수 있는 건 기껏해야 * 정도다
+W	pay	Let me see. I could go as high as	글쎄…… *까지는 줄 수 있다
+W	pay	I think I could pay you	*라면 지불할 수 있을 것 같다
+W	pay	I hope you can accept	*에 맡아준다면 고맙겠군
+W	pay	I know your time is valuable, worth at least	당신의 시간이 귀중하다는 건 안다. 적어도 * 정도의 가치는 있다
+W	pay	I'll pay you all I have;	가진 걸 전부 주겠다. *다
+W	pay	You can have everything, say	전부 주겠다. * 정도면 어떨까
+W	pay	Don't be upset, but all I can afford is	화내지는 말아 줬으면 하는데, 지불할 수 있는 건 *뿐이야
+W	pay	I would give you more, but all I have is	더 주고 싶지만, 지금 가진 건 *밖에 없어
+W	pay	I hope you can do this for	*에 해 줄 수 없을까?
+W	pay	I… I can pay you	나, 나는 * 정도라면 낼 수 있어
+W	pay	If you can do this, I'll give you	해 준다면 *를 줄게
+W	pay	The trouble is, I can only afford to pay	곤란하게도, 지불할 수 있는 건 *뿐이야
+W	pay	I suppose I could even pay you	* 정도는 지불해 줄 수 있어
+W	pay	Since you're doing this for me, I could pay 	나를 위해 하는 일이니, *를 지불해 주지
+W	pay	Not that you'll likely survive, but if you do this,	살아남을 수 있을 것 같진 않지만, 해낸다면 *를 주지.
+W	pay	I guess your wasted efforts are worth	네가 헛수고를 한 것에도 * 정도의 가치는 있겠지.
+W	pay	Should you manage not to bungle things,	실수 없이 해낸다면, *를 주마.
+W	pay	Not that you deserve so much, but I'm offering	그 정도 가치는 없지만, *를 주도록 하지.
+W	pay	I'd rather crush your skull, but since I need this done,	두개골을 박살 내고 싶지만, 처리해 줘야 할 일이 있으니 *를 주겠다.
+W	pay	Try not to upset me and I might pay you	나를 화나게 하지 않는다면, *를 줄지도 모르지.
+W	pay	Your feeble efforts could earn you	네 보잘것없는 일솜씨로도 * 정도는 벌 수 있을 거다.
+W	pay	As undeserving as you might be, you'll get	가치는 없겠지만, *를 주마.
+
+# 名乗り（random_*.2da の NAME）。* は名前
+W	nm	My name is	내 이름은 *다.
+W	nm	You may call me	*라고 불러주면 돼.
+W	nm	Allow me to introduce myself, I'm	자기소개를 하지. 나는 *다.
+W	nm	It would please me if you would call me	*라고 불러주면 기쁘겠군.
+W	nm	All my friends call me	친구들은 다들 나를 *라고 부르지.
+W	nm	Let me tell you my name, it's	이름을 밝혀두지. *다.
+W	nm	I think I can trust you enough to tell you I'm called	당신은 믿을 만한 것 같으니 알려주지. 나는 *라고 불린다.
+W	nm	I do enjoy meeting new people. I'm	새로운 만남은 정말 즐겁군. 나는 *다.
+W	nm	Just call me	*라고 불러라.
+W	nm	I hope you will call me	*라고 불러주면 고맙겠군.
+W	nm	You can call me	*라고 불러라.
+W	nm	Let's try to get along. You can call me	잘 지내보자고. *라고 불러라.
+W	nm	I suppose a name would help here. Call me	이름이 없으면 불편하겠지? *라고 불러라.
+W	nm	I am often referred to as	나는 흔히 *라고 불린다.
+W	nm	If you need a name, you can call me	이름이 필요하다면, *라고 불러라.
+W	nm	This is a good time for introductions. Call me	마침 잘됐으니 이름을 밝혀두지. *라고 불러라.
+W	nm	I always wanted to be called	전부터 *라고 불리고 싶었거든.
+W	nm	It would be easiest if you would refer to me as	*라고 불러주는 게 제일 간편하겠군.
+W	nm	I shouldn't be telling you this, but my name is	사실 말하면 안 되는 거지만, 내 이름은 *야.
+W	nm	Don't go spreading this around, but my name is	남들에게 떠벌리지는 마, 내 이름은 *야.
+W	nm	Since you haven't hurt me yet, you can call me	아직 해를 입은 건 아니니까, *라고 불러도 돼.
+W	nm	People are less likely to hurt you when they know your name. Mine is	이름을 알면 상대에게 상처 입히기 어렵다고 하잖아. 내 이름은 *야.
+W	nm	I should tell you that I'm known as	말해두는 게 좋겠지. 난 *라고 불려.
+W	nm	If it will relax you, I'll tell you my name is	그걸로 안심이 된다면 이름을 밝히지. 내 이름은 *야.
+W	nm	I was receiving death threats, so I changed my name to	죽이겠다는 협박을 받아서, 이름을 *로 바꿨어.
+W	nm	I always seem to get into trouble when I tell people that my name is	내 이름이 *라고 밝히면, 꼭 항상 귀찮은 일이 생기더라고.
+W	nm	Have you heard of me? Probably not. My name's	내 얘기 들어본 적 있어? 없겠지. 내 이름은 *야.
+W	nm	It used to be a much easier place to live. Oh, you can call me	예전엔 훨씬 살기 좋은 곳이었는데. 아, *라고 불러줘.
+W	nm	If you need a name, call me	이름이 필요하다면, *라고 불러.
+W	nm	I hate to reveal anything about myself, but you may call me	내 정체를 밝히는 건 딱 질색이지만, *라고 부르도록 해.
+W	nm	The name is	이름은 *야.
+W	nm	If you must, you can call me	정 그렇다면, *라고 불러.
+W	nm	Use my name respectfully. It's	경의를 표하며 불러라. *라고.
+W	nm	I have many names, but you will have to know me as	이름은 여러 개 있지만, 너에게는 *라고 해두지.
+W	nm	Not that I should grace you with my name, but call me	굳이 이름을 밝힐 의무는 없지만, *라고 불러라.
+W	nm	I won't draw this out. Call me	간단히 말하지. *라고 불러라.
+W	nm	You had better show me some respect. Call me	조금은 경의를 표하도록 해라. *라고 불러라.
+W	nm	Before we go any further, you can call me	이야기를 시작하기 전에 말해두지. *라고 불러라.
+
+# 雇われ冒険者（hireling.2da）
+W	hadv	an adventurer	모험가
+W	hadv	an explorer	탐험가
+W	hadv	a fortune-hunter	일확천금을 노리는 자
+W	hadv	a mercenary	용병
+W	hadv	an opportunist	기회를 포착하는 데 능한 자
+W	hadv	a speculator	투기꾼
+W	hadv	a traveler	여행자
+W	hadv	a venturer	모험가
+W	hadv	a voyager	나그네
+W	hadv	a wanderer	방랑자
+W	been	been	있다
+W	been	lived	살고 있다
+W	been	been stuck	발이 묶여 있다
+W	been	been living	살고 있다
+W	been	been marooned	남겨져 있다
+W	been	been residing	살고 있다
+W	been	been abiding	머물고 있다
+W	been	been dwelling	눌러앉아 있다
+W	been	been enduring	견디며 살고 있다
+W	been	been holed up	틀어박혀 있다
+W	been	been occupied	자리 잡고 있다
+W	been	remained	머물고 있다
+W	been	been lodging	숙식하고 있다
+W	been	been staying	체류하고 있다
+W	been	been a tenant	셋방살이하고 있다
+W	time	days	며칠 동안
+W	time	weeks	몇 주 동안
+W	time	months	몇 달 동안
+W	time	years	몇 년 동안
+W	time	decades	수십 년 동안
+W	time	ages	꽤 오랫동안
+W	time	ever	줄곧
+W	time	longer than I can remember	기억나지 않을 정도로 오랫동안
+W	time	too long	너무 길 정도로
+W	time	a dragon's age	용의 수명만큼이나 긴
+W	useful	useful to	유용한
+W	useful	handy to	아주 요긴한
+W	useful	beneficial to	도움이 되는
+W	useful	effective for	믿음직한
+W	useful	functional for	쓸모 있는
+W	useful	practical for	정말 유용한
+W	useful	helpful to	보탬이 되는
+W	useful	propitious for	행운을 가져다주는
+W	useful	serviceable for	제대로 쓸 수 있는
+W	useful	suited to	안성맞춤인
+W	useful	worthwhile for	고용할 가치가 있는
+W	hiring	hiring	고용할 마음이 있는가?
+W	hiring	employing	나를 고용해 줄 텐가?
+W	hiring	looking	동료를 찾고 있는가?
+W	hiring	interested	흥미가 있는가?
+W	hiring	curious	마음이 끌리는가?
+W	hiring	enticed	마음이 움직였는가?
+W	hiring	impressed	감명받았는가?
+W	hiring	inspired	그럴 마음이 생겼는가?
+W	hiring	keen on me	내가 마음에 드는가?
+W	hiring	sold on this	이 제안을 받아들일 텐가?
+W	ask	ask	_
+W	ask	demand	_
+W	ask	expect	_
+W	ask	want	_
+W	ask	desire	_
+W	ask	beseech you	_
+W	ask	beg of you	_
+W	ask	exact	_
+W	ask	press you for	_
+W	ask	request	_
+W	ask	implore of you	_
+W	ask	entreat from you	_
+W	treas	treasure we get	손에 넣은 보물
+W	treas	we find	발견한 것
+W	treas	we take	빼앗은 것
+W	treas	we earn	벌어들인 것
+W	treas	we get	손에 넣은 것
+W	treas	we come across	우연히 마주친 것
+W	treas	gold we find	발견한 금화
+W	treas	riches we find	발견한 보물
+W	treas	wealth we gain	얻은 부
+W	treas	valuables we find	발견한 귀중품
+
+# 迷宮の名前（dungeon_name.2da）
+W	dadj	Deepest	가장 깊은
+W	dadj	Sweltering	작열하는
+W	dadj	Forbidden	금단의
+W	dadj	Deafening	굉음이 울리는
+W	dadj	Vicious	흉악한
+W	dadj	Haunted	저주받은
+W	dadj	Deadly	죽음의
+W	dadj	Gibbering	비명 소리가 들리는
+W	dadj	Lost	잃어버린
+W	dadj	Forgotten	잊혀진
+W	dadj	Decadent	타락한
+W	dadj	Caustic	부식된
+W	dadj	Demented	광기의
+W	dadj	Detestable	끔찍한
+W	dadj	Dangerous	위험한
+W	dadj	Ancient	태고의
+W	dadj	Luckless	불운한
+W	dadj	Massive	거대한
+W	dadj	Frozen	얼어붙은
+W	dadj	Deceitful	거짓의
+W	dadj	Hungry	굶주린
+W	dadj	Sickening	소름 끼치는
+W	dadj	Miserable	비참한
+W	dadj	Incalculable	헤아릴 수 없는
+W	dadj	Foreboding	불길한
+W	dsub	Dungeon	지하 감옥
+W	dsub	Pit	구멍
+W	dsub	Labyrinth	미궁
+W	dsub	Lair	소굴
+W	dsub	Fester	썩은 구멍
+W	dsub	Prison	감옥
+W	dsub	Chamber	공간
+W	dsub	Vault	지하실
+W	dsub	Crypt	지하 묘지
+W	dsub	Cave	동굴
+W	dsub	Mine	갱도
+W	dsub	Hell	지옥
+W	dsub	Sanctuary	성역
+W	dsub	Mortuary	영안소
+W	dsub	Cloister	회랑
+W	dsub	Hole	지하 감옥
+W	dsub	Den	보금자리
+W	dsub	Catacomb	카타콤
+W	dsub	Sepulcher	무덤
+W	dsub	Cavern	대동굴
+W	dsub	Nest	둥지
+W	dsub	Haunt	거점
+W	dsub	Sanctum	지성소
+W	dsub	Void	허공
+W	dsub	Chasm	심연
+W	dobj	Evil	악
+W	dobj	Undermountain	언더마운틴
+W	dobj	Despair	절망
+W	dobj	Hate	증오
+W	dobj	Malice	악의
+W	dobj	Kings	왕들
+W	dobj	Swords	검
+W	dobj	Spells	주문
+W	dobj	Darkness	어둠
+W	dobj	Fiends	마물
+W	dobj	Blades	칼날
+W	dobj	Bones	뼈
+W	dobj	Anguish	고뇌
+W	dobj	Guilt	죄
+W	dobj	the Dark One	어둠의 존재
+W	dobj	Malcontent	반역자
+W	dobj	Blood	피
+W	dobj	Corpses	시체
+W	dobj	Night	밤
+W	dobj	Madness	광기
+W	dobj	Nocturne	야상곡
+W	dobj	Maggots	구더기
+W	dobj	Eternity	영원
+W	dobj	the Damned	저주받은 자들
+W	dobj	Bitterness	원한
+
+# ======== v1.8: 無限のダンジョン以外も含む、台本が画面に出す文（S の台本の型は下の T、D は S でない台本の丸ごとの定数、R は混ざった文に残る名前）
+
+# ---- 無限のダンジョン
+S	cac_id1_ent03
+S	con_id1_jrnl02
+S	cac_id1_ccl
+S	con_id1_jlst0109
+S	con_id1_jrnl45
+S	con_id1_ent46
+S	exe_id1_camp
+# ---- ダガーフォードの闇
+S	ohb_ac_creech
+S	rb_junior_phb
+S	c4_xs_bw_smith2
+S	hf_tu_skillcheck
+# ---- アイスウィンド・デイルの破滅
+S	sca_respawn_003
+# ---- ムーンシーの暴君たち（属性の変化、さいころ）
+S	cac_tm_beggar1
+S	cac_tm_bennart2
+S	cac_tm_chaotic1
+S	cac_tm_chaotic2
+S	cac_tm_chaotic5
+S	cac_tm_creelgood
+S	cac_tm_dazel1
+S	cac_tm_elfattack
+S	cac_tm_evil1
+S	cac_tm_evil2
+S	cac_tm_evil5
+S	cac_tm_fzoul4
+S	cac_tm_good1
+S	cac_tm_good2
+S	cac_tm_good5
+S	cac_tm_gooddone
+S	cac_tm_grave1
+S	cac_tm_grims2
+S	cac_tm_hali1
+S	cac_tm_ilandra3
+S	cac_tm_karim1
+S	cac_tm_killshark
+S	cac_tm_lawful1
+S	cac_tm_lawful2
+S	cac_tm_lawful5
+S	cac_tm_lita1
+S	cac_tm_maganus1
+S	cac_tm_merrik2
+S	cac_tm_noric4
+S	cac_tm_snow2
+S	cac_tm_snow3k
+S	cac_tm_snow4
+S	cac_tm_vapor1
+S	hf_tu_search_get
+S	hf_ut_align_c_1
+S	hf_ut_align_c_2
+S	hf_ut_align_c_5
+S	hf_ut_align_e_1
+S	hf_ut_align_e_2
+S	hf_ut_align_e_5
+S	hf_ut_align_g_1
+S	hf_ut_align_g_2
+S	hf_ut_align_g_5
+S	hf_ut_align_l_1
+S	hf_ut_align_l_2
+S	hf_ut_align_l_5
+S	ndt_tm_gloomfang
+S	ndt_tm_karim
+S	ndt_tm_shrazgul
+S	ndt_tm_vaporand0
+S	pdt_tm_chaotic1
+S	pdt_tm_chaotic5
+S	pun_tm_chaotic1
+S	pun_tm_chaotic5
+S	ten_tm_stocks
+S	pus_tm_dicegame1
+# ---- コーミアのワイバーンの王冠
+S	dla_atsalv2token
+S	dla_ex_archery
+# ---- ShadowGuard
+S	area_dr_01_enter
+S	conv_cutscn_end
+S	conv_oakriscut
+S	conv_sc_crim_04
+S	trig_s0_ak_disc
+S	hench_i0_equip
+# ---- Contest Of Champions
+S	coc_area_hb
+
+# ---- 無限のダンジョン: 迷宮の選択・テーマ・宝のレベル・野営地の名前
+T	Examining dungeons {a} to {b}.	미궁 {a}～{b}를 조사하고 있습니다.
+T	The primary themes of this dungeon are {lvs}.	이 미궁의 주요 테마: {lvs}.
+T	The secondary themes of this dungeon are {lvs}.	이 미궁의 부차적 테마: {lvs}.
+T	The primary theme of this dungeon is {th}.	이 미궁의 주요 테마: {th}.
+T	The secondary theme of this dungeon is {th}.	이 미궁의 부차적 테마: {th}.
+T	Treasure is equal to party level.	보물의 레벨은 파티 레벨과 같습니다.
+T	Treasure is {n} levels higher than party level.	보물의 레벨은 파티 레벨보다 {n} 높습니다.
+T	Treasure is {n} level higher than party level.	보물의 레벨은 파티 레벨보다 {n} 높습니다.
+T	Treasure is {n} levels lower than party level.	보물의 레벨은 파티 레벨보다 {n} 낮습니다.
+T	Treasure is {n} level lower than party level.	보물의 레벨은 파티 레벨보다 {n} 낮습니다.
+T	Battletide	전투의 흐름
+T	Endurance	지구력
+T	Merchant	상인
+T	Monster Seller	괴물 상인
+T	Spell-Caster	주문 상인
+T	{who} Hireling	{who}(고용된 모험가)
+T	{who} Minion	{who}(부하)
+
+# ---- ダガーフォードの闇
+T	Drop {x} in a cauldron, boss. {y} might make a tasty meal.	저 녀석을 큰 솥에 넣고 끓여버리죠, 보스. 꽤 괜찮은 요리가 될지도 몰라요.
+T	{x}  looks very flammable, master. Let's find out!	이 녀석은 아주 잘 탈 것 같네요, 주인님. 한번 시험해 볼까요!
+T	Oh, look. The {crqk} of mediocrity has arrived.	어라, 봐라. 평범한 {crqk} 녀석이 나타났군.
+T	Grrr! I can smell {x}, but where did {y} go?	크르르! 냄새는 나는데, 어디로 사라진 거야?
+T	Moradin's {mw}	모라딘의 {mw}
+T	{q}There you are.{q2}	{q}거기 있었군.{q2}
+T	... {hfsk} Skill Check: Success ...	… …{hfsk}기술 판정: 성공……
+T	{hfsk}: {tx}	{hfsk}: {tx}
+W	crqk	king	왕
+W	crqk	queen	여왕
+W	hfsk	Listen	듣기
+W	hfsk	Lore	지식
+W	hfsk	Search	수색
+W	hfsk	Spellcraft	주문학
+W	hfsk	Spot	시인
+G	Weapon	무기
+
+# ---- アイスウィンド・デイルの破滅（何回よみがえったか）
+T	{cnt} additional times	{cnt}회까지
+T	{cnt} times	{cnt}회
+T	{cnt} time	{cnt}회
+
+# ---- ムーンシーの暴君たち
+T	Alignment Shift: {n} towards {al}	성향 변화: {n}{al}
+W	al	Good	(선으로)
+W	al	Evil	(악으로)
+W	al	Lawful	(질서로)
+W	al	Chaotic	(혼돈으로)
+W	al	_	_
+T	{who} rolls {a} and {b}	{who}의 주사위 결과는 {a}와 {b}입니다.
+
+# ---- コーミアのワイバーンの王冠
+T	killed {n} of the bandits	산적 {n}명을 쓰러뜨렸다.
+T	, {who} and {who2}	, {who}나 {who2}와 함께
+T	 and {who}	, {who}와 함께
+T	{a} defeats {b} and moves on to the next match!	{a}가 {b}를 꺾고 다음 경기로 진출합니다!
+T	{c1} The Score at this time is {a} vs {b}	{c1} 현재 점수는 {a} 대 {b}입니다.
+T	<c{cc}>{arc}</c>	<c{cc}>{arc}</c>
+T	{x}  <c{cc}>{arc}</c>	{x}  <c{cc}>{arc}</c>
+W	arc	MISS	빗나감
+W	arc	WILD SHOT	크게 빗나감
+W	arc	WHITE	하양
+W	arc	BLACK	검은색
+W	arc	BLUE	파랑
+W	arc	RED	빨강
+W	arc	G O L D	금색
+
+# ---- ShadowGuard
+T	[{who}]  No!  Now is not {sgpos} time!  Begone!  You do not hold sway here yet!	[{who}]  이런! 지금은 아직 {sgpos}할 때가 아니다! 꺼져라! 넌 아직 이곳에서 힘을 행사할 자격이 없다!
+T	[{who}]  [Hsss...]  You cannot protect {sgobj} forever!  I shall have {sgobj2}, and you shall not stand in my path!	[{who}]  [쉿……] 네가 {sgobj}를 언제까지 지킬 수 있을 것 같으냐! {sgobj2}는 내가 가져가겠다. 내 앞길을 막게 두지 않겠다!
+T	[{who}]  Wake up, {pc}, wake up!  Hear my call!  Wake up......	[{who}]  정신 차려라, {pc}, 정신 차려! 내 목소리가 들리느냐! 정신 차려라……
+T	[{who}] My {sgsd}! I have been so worried about you! Come here and let your old father have a good look at you!	[{who}]  나의 {sgsd}야! 얼마나 걱정했는지 모른다! 이리 와서, 늙은 아버지에게 얼굴 좀 자세히 보여다오!
+T	[{who}]  Excuse me, {sgsir}, but might my companions and I have a moment of your time?	[{who}]  실례지만, {sgsir}, 동료분들과 함께 잠시 시간을 좀 내주실 수 있겠습니까?
+T	I really like the {it}.	이 {it}, 정말 마음에 드는군.
+T	I like my unidentifed {mine} better than the {it}.	{it}보다는, 내가 가진 미감정 {mine}이 더 좋군.
+T	I like my {mine} better than the {it}.	{it}보다는 내 것이 더 좋네.
+T	I was physically unable to equip the {it}! I'll keep it in my backpack.	체격 때문에 {it}을(를) 장착할 수 없어! 배낭에 넣어두자.
+T	I decided not to equip the {it}. It's in my backpack.	{it}은(는) 장착하지 않기로 했다. 배낭에 넣어두었다.
+T	I managed to equip the {it}.	{it}을(를) 장착했다.
+W	sgpos	her	그녀의
+W	sgpos	his	그의
+W	sgobj	her	그녀
+W	sgobj	him	그
+W	sgsd	daughter	딸
+W	sgsd	son	아들
+W	sgsir	madam	부인
+W	sgsir	sir	남편
+G	unidentified piece of armor	미확인 갑옷
+G	unidentified cloak	미확인 망토
+G	unidentified pair of boots	미확인 장화
+G	unidentified handwear	미확인 장갑
+G	unidentified helmet	미확인 투구
+G	unidentified belt	미확인 허리띠
+G	unidentified ring	미확인 반지
+G	unidentified amulet	미확인 목걸이
+G	unidentified torch	미확인 횃불
+
+# ---- Contest Of Champions
+T	{cocc} Team Wins!	{cocc} 팀의 승리!
+W	cocc	Blue	파랑
+W	cocc	Red	빨강
+W	cocc	Gold	금색
+W	cocc	Purple	보라색
+W	cocc	_	_
+
+# ---- D: S でない台本が画面に出す命令へ丸ごとの定数で渡す語
+# ダガーフォードの闇（<CUSTOM500>・<CUSTOM501> の種族、<CUSTOM555>、名前）
+D	dwarf	드워프
+D	elf	엘프
+D	gnome	노움
+D	half-elf	하프 엘프
+D	half-orc	하프 오크
+D	halfling	하프링
+D	human	인간
+D	Unrecognized-Race	이종족
+D	unrecognized-race	이종족
+D	him	그 녀석
+D	her	그 여자
+D	Bleuuarghh	우웨엑
+D	Jared	재러드
+D	Vetrixia	베트릭시아
+D	Sememmon	세메몬
+# ムーンシーの暴君たち（ルーレットの色、名前）
+D	blue	파랑
+D	red	빨강
+D	white	하양
+D	Eremuth	엘렘스
+# コーミアのワイバーンの王冠（旅の日数・手段・行き先、馬の値段、呼びかけ、名前、投石機・馬の表示）
+D	night	저녁
+D	nights	저녁
+D	horseback	말
+D	foot	도보
+D	Barrow	무덤
+D	Thunderstone	뇌석
+D	Morfen	모펜
+D	Ending	결말
+D	Farmland	농지
+D	free	무료
+D	gentleman	신사
+D	lady	부인
+D	laddy	꼬마
+D	lassy	아가씨
+D	brother	형제
+D	sister	자매
+D	Sir	경
+D	Lady	부인
+D	Jonas	조나스
+D	Manthis	만시스
+D	Reloading	장전 중
+D	Assigned	할당함
+D	Aborted	중단함
+# ShadowGuard（<CUSTOM6001>〜<CUSTOM6004>・<CUSTOM6020>、空腹）
+D	son	아들
+D	daughter	딸
+D	Son	아들
+D	Daughter	딸
+D	chap	청년
+D	lassie	아가씨
+D	Jalen	제일렌
+D	Jayla	제일라
+D	Stormcrow	스톰크로우
+D	STARVATION!	기아!
+# Kingmaker（<CUSTOM6004> の神の名）
+D	Pharos	파로스
+D	Callahi	카라하이
+D	Veragok	베라고크
+D	Churl	찰
+D	Rictos	릭토스
+D	Suhili	스히리
+D	Jaess	제스
+D	Tamose	타모즈
+# Contest Of Champions・ソード・コーストの海賊・HotU
+D	Unlimited	무제한
+D	North	북쪽
+D	Zero	제로
+# Witch's Wake の亜種族（SetSubRace。表では種族名だけ訳されていた）
+D	Dwarf: Cairn	드워프: 케언
+D	Dwarf: Lorekeeper	드워프: 로어키퍼
+D	Elf: Shadow	엘프: 섀도우
+D	Elf: Sylvan	엘프: 실반
+D	Elf: Nomad	엘프: 노마드
+D	Gnome: Deep	노움: 딥
+D	Gnome: Tinker	노움: 팅커
+D	Halfling: Feral	하플링: 페럴
+D	Halfling: Imperial	하플링: 임페리얼
+D	Half-Elf: Air-Touched	하프 엘프: 에어 터치드
+D	Half-Elf: Water-Touched	하프 엘프: 워터 터치드
+D	Half-Elf: Peregrine	하프 엘프: 페레그린
+D	Half-Elf: Tainted	하프 엘프: 테인티드
+D	Half-Elf: Shadow	하프 엘프: 섀도우
+D	Half-Elf: Sylvan	하프 엘프: 실반
+D	Half-Elf: Nomad	하프 엘프: 노마드
+D	Half-Orc: Earth-Touched	하프 오크: 어스 터치드
+D	Half-Orc: Fire-Touched	하프 오크: 파이어 터치드
+D	Half-Orc: Peregrine	하프 오크: 페레그린
+D	Half-Orc: Tainted	하프 오크: 테인티드
+D	Half-Orc: Sojourner	하프 오크: 소저너
+D	Human: Air-Touched	인간: 에어 터치드
+D	Human: Water-Touched	인간: 워터 터치드
+D	Human: Earth-Touched	인간: 어스 터치드
+D	Human: Fire-Touched	인간: 파이어 터치드
+D	Human: Peregrine	인간: 페레그린
+D	Human: Tainted	인간: 테인티드
+
+# ---- R: 日本語の文に残った名前
+R	Aladara	아라다라
+R	Ulan	우란
