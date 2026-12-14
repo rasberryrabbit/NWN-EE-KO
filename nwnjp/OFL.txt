@@ -1,8 +1,30 @@
-Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'
+== NWN EE 한국어 패치 폰트 라이선스 ==
+■ 구성
+이 폰트(BIZUDPGothic-Regular.ttf)는 나눔고딕 Regular를 베이스로 하고, TLK·모듈
+문자열 표시에 필요한 가나·한자·키릴·악센트 라틴 247자의 글리프를 Noto Sans KR
+(Adobe Source Han Sans KR 계열)에서 이식한 파생 폰트(Modified Version)다.
+
+■ 저작권
+- 나눔고딕: Copyright (c) 2011 NHN Corporation / 서체 디자인 Sandoll Communications Inc.
+  (Reserved Font Name: Nanum, NanumGothic 등 — 본 파생 폰트는 이 이름을 사용하지 않음)
+- 이식 글리프(Noto Sans KR): Copyright (c) 2014-2021 Adobe (http://www.adobe.com/)
+  (Reserved Font Name: 'Source' — 본 파생 폰트는 이 이름을 사용하지 않음)
+
+■ 라이선스
+두 저작물 모두 SIL Open Font License 1.1이며, 본 파생 폰트 역시 아래 전문대로
+OFL 1.1로만 배포된다(다른 라이선스로 재배포 불가). 아래 전문은 두 저작물에
+공통으로 적용된다.
+게임 표시용 페이스명 'BIZ UDPGothic'은 JP 패치 로더(version.dll) 하드코딩 호환용
+기능상 이름으로, Morisawa의 상용 서체 BIZ UD Gothic과는 무관하다.
+------------------------------------------------------------
+Copyright (c) 2010, NHN Corporation (http://www.nhncorp.com),
+with Reserved Font Name Nanum, Naver Nanum, NanumGothic, Naver 
+NanumGothic, NanumMyeongjo, Naver NanumMyeongjo, NanumBrush, Naver
+NanumBrush, NanumPen, Naver NanumPen.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-https://scripts.sil.org/OFL
+http://scripts.sil.org/OFL
 
 
 -----------------------------------------------------------
