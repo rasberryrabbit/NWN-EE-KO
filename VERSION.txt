@@ -3,7 +3,7 @@ NWN EE 한국어 패치 VERSION 1.9
 레이아웃: 일본어 패치(zip)와 동일 파일 구성 — 누락 0
 
 파일 소스:
-  BIZUDPGothic-Regular.ttf  한글 폰트 (6,224,848B, 페이스명 'BIZ UDPGothic', 한글 11172/11172)
+  BIZUDPGothic-Regular.ttf  한글 폰트 (6,230,984B, 페이스명 'BIZ UDPGothic', 한글 11172/11172, 일본 한자 18자·U+200B 표시 픽스)
   OFL.txt               Noto Sans KR (OFL 1.1)
   version.dll           JP zip에서 추출
 

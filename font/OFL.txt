@@ -1,8 +1,30 @@
-Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'
+== NWN EE 한국어 패치 폰트 라이선스 ==
+■ 구성
+이 폰트(BIZUDPGothic-Regular.ttf)는 Noto Sans KR Regular(Adobe Source Han Sans KR 계열,
+SIL Open Font License 1.1)를 베이스로 한 파생 폰트(Modified Version)다.
+2026-12-16 표시 픽스에서 일본 한자 18자(凪営噛変属従択揺数残砕穏説読込険験鶏)의 글리프를
+BIZ UDGothic Regular(Version 1.051)에서 이식했고, 제로폭 공백(U+200B)은 빈 글리프로
+추가했다. 기존 글리프의 외곽선은 전부 그대로다(전수 해시 비교로 확인).
+
+■ 저작권
+- 베이스(Noto Sans KR): Copyright (c) 2014-2021 Adobe (http://www.adobe.com/)
+  (Reserved Font Name: 'Source' — 본 파생 폰트는 이 이름을 사용하지 않음)
+- 이식 글리프(BIZ UDGothic 18자): Copyright 2022 The BIZ UDGothic Project Authors
+  (https://github.com/googlefonts/morisawa-biz-ud-gothic) — RFN 선언 없음
+
+■ 라이선스
+두 저작물 모두 SIL Open Font License 1.1이며, 본 파생 폰트 역시 아래 전문대로
+OFL 1.1로 배포된다(다른 라이선스로 재배포 불가).
+게임 표시용 페이스명 'BIZ UDPGothic'은 JP 패치 로더(version.dll) 하드코딩 호환용
+기능상 이름이다.
+------------------------------------------------------------
+Copyright (c) 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+
+Copyright 2022 The BIZ UDGothic Project Authors (https://github.com/googlefonts/morisawa-biz-ud-gothic)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
-https://scripts.sil.org/OFL
+http://scripts.sil.org/OFL
 
 
 -----------------------------------------------------------

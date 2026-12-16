@@ -4,8 +4,8 @@
 ■ 개요
 - 일본어 패치 로더(version.dll) 방식의 한국어 TLK + 한글 폰트 + 모듈 문자열 패치입니다.
 - 게임 본체(data 폴더)는 수정하지 않으며, 되돌리기는 파일 삭제만으로 가능합니다.
-- 한글 폰트: Noto Sans KR / 나눔고딕 Regular 기반 - (OFL 1.1, 페이스명 'BIZ UDPGothic'으로 리네임,
-  가나·한자 등 필요 문자는 Noto Sans KR(OFL 1.1)에서 이식)
+- 한글 폰트: Noto Sans KR Regular 기반 (OFL 1.1, 페이스명 'BIZ UDPGothic'으로 리네임,
+  일본 한자 18자는 BIZ UDGothic(OFL 1.1)에서 이식)
 
 ■ 파일 구성 (일본어 패치와 동일 레이아웃)
   version.dll                     로더 — nwnjp 폴더의 파일을 게임에 주입
